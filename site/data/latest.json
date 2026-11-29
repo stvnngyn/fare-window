@@ -1,0 +1,193 @@
+{
+  "routes": {
+    "HND": {
+      "lowest": 1138,
+      "price_level": "typical",
+      "typical_range": [
+        820,
+        1250
+      ],
+      "options": [
+        {
+          "price": 1138,
+          "airline": "Scoot",
+          "airline_code": "TR",
+          "airlines": [
+            "Scoot"
+          ],
+          "flight_numbers": [
+            "TR 41",
+            "TR 804"
+          ],
+          "layovers": [
+            {
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 1375,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 2255,
+          "departs": "2027-02-12 13:25",
+          "arrives": "2027-02-14 01:00"
+        },
+        {
+          "price": 1366,
+          "airline": "Korean Air",
+          "airline_code": "KE",
+          "airlines": [
+            "Korean Air"
+          ],
+          "flight_numbers": [
+            "KE 404",
+            "KE 755"
+          ],
+          "layovers": [
+            {
+              "id": "ICN",
+              "name": "Incheon International Airport",
+              "minutes": 150,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 905,
+          "departs": "2027-02-12 10:20",
+          "arrives": "2027-02-12 23:25"
+        },
+        {
+          "price": 1457,
+          "airline": "Korean Air",
+          "airline_code": "KE",
+          "airlines": [
+            "Korean Air"
+          ],
+          "flight_numbers": [
+            "KE 404",
+            "KE 751"
+          ],
+          "layovers": [
+            {
+              "id": "ICN",
+              "name": "Incheon International Airport",
+              "minutes": 100,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 870,
+          "departs": "2027-02-12 10:20",
+          "arrives": "2027-02-12 22:50"
+        },
+        {
+          "price": 1593,
+          "airline": "Philippine Airlines",
+          "airline_code": "PR",
+          "airlines": [
+            "Philippine Airlines"
+          ],
+          "flight_numbers": [
+            "PR 212",
+            "PR 424"
+          ],
+          "layovers": [
+            {
+              "id": "MNL",
+              "name": "Ninoy Aquino International Airport",
+              "minutes": 145,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 885,
+          "departs": "2027-02-12 11:30",
+          "arrives": "2027-02-13 00:15"
+        },
+        {
+          "price": 1630,
+          "airline": "China Eastern",
+          "airline_code": "MU",
+          "airlines": [
+            "China Eastern"
+          ],
+          "flight_numbers": [
+            "MU 736",
+            "MU 537"
+          ],
+          "layovers": [
+            {
+              "id": "PVG",
+              "name": "Shanghai Hongqiao International Airport",
+              "minutes": 275,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1080,
+          "departs": "2027-02-12 21:30",
+          "arrives": "2027-02-13 13:30"
+        },
+        {
+          "price": 1834,
+          "airline": "Singapore Airlines",
+          "airline_code": "SQ",
+          "airlines": [
+            "Singapore Airlines"
+          ],
+          "flight_numbers": [
+            "SQ 222",
+            "SQ 636"
+          ],
+          "layovers": [
+            {
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 115,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 990,
+          "departs": "2027-02-12 15:50",
+          "arrives": "2027-02-13 06:20"
+        },
+        {
+          "price": 1912,
+          "airline": "Singapore Airlines",
+          "airline_code": "SQ",
+          "airlines": [
+            "Singapore Airlines"
+          ],
+          "flight_numbers": [
+            "SQ 212",
+            "SQ 634"
+          ],
+          "layovers": [
+            {
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 60,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 935,
+          "departs": "2027-02-12 08:05",
+          "arrives": "2027-02-12 21:40"
+        },
+        {
+          "price": 2176,
+          "airline": "ANA",
+          "airline_code": "NH",
+          "airlines": [
+            "ANA"
+          ],
+          "flight_numbers": [
+            "NH 890"
+          ],
+          "layovers": [],
+          "total_minutes": 590,
+          "departs": "2027-02-12 12:25",
+          "arrives": "2027-02-12 20:15"
+        }
+      ],
+      "checked_at": "2026-11-29T06:42:57+00:00"
+    }
+  },
+  "source": "live",
+  "updated_at": "2026-11-29T06:42:57+00:00"
+}

@@ -36,6 +36,49 @@ class ParseTests(unittest.TestCase):
         self.assertIsNone(cp.parse_response({})["lowest"])
 
 
+REAL_HND = json.loads((cp.FIXTURE.parent / "serpapi_real_hnd.json").read_text())
+
+
+class RealResponseTests(unittest.TestCase):
+    """A real SYD-HND response from 29 Nov 2026 (12 Feb to 26 Feb 2027), checked against Google Flights."""
+
+    def setUp(self):
+        self.snap = cp.parse_response(REAL_HND)
+
+    def test_no_api_key_in_fixture(self):
+        self.assertNotIn("api_key", json.dumps(REAL_HND))
+
+    def test_lowest_is_the_cheapest_return_fare(self):
+        # Google Flights showed "From $1,138 round trip total" for the Scoot option.
+        self.assertEqual(self.snap["lowest"], 1138)
+        self.assertEqual(self.snap["options"][0]["price"], 1138)
+        self.assertEqual(self.snap["price_level"], "typical")
+        self.assertEqual(self.snap["typical_range"], [820, 1250])
+
+    def test_keeps_cheapest_options_sorted_without_duplicates(self):
+        prices = [o["price"] for o in self.snap["options"]]
+        self.assertEqual(len(prices), cp.MAX_OPTIONS)
+        self.assertEqual(prices, sorted(prices))
+        self.assertEqual(len({tuple(o["flight_numbers"]) for o in self.snap["options"]}), len(prices))
+
+    def test_price_history_is_daily(self):
+        ph = REAL_HND["price_insights"]["price_history"]
+        gaps = {b[0] - a[0] for a, b in zip(ph, ph[1:])}
+        self.assertTrue(gaps <= {82800, 86400, 90000})  # one day, give or take a daylight-saving hour
+
+    def test_airline_codes_for_low_cost_and_codeshare(self):
+        codes = {o["flight_numbers"][0]: o["airline_code"] for o in self.snap["options"]}
+        self.assertEqual(codes["TR 41"], "TR")   # Scoot, low-cost
+        self.assertEqual(codes["NH 890"], "NH")  # ANA ticket, but flown by Air Japan (see plane_and_crew_by)
+
+    def test_layover_overnight_flag_is_missing_in_real_data(self):
+        # The Scoot option sits in Singapore for 22h 55m overnight, yet the layover has no "overnight" key.
+        # Stage 2 should work overnight stops out from the flight times instead.
+        scoot = self.snap["options"][0]
+        self.assertEqual(scoot["layovers"][0]["minutes"], 1375)
+        self.assertFalse(scoot["layovers"][0]["overnight"])
+
+
 class HistoryTests(unittest.TestCase):
     def test_one_point_per_day_and_seed_does_not_overwrite(self):
         with tempfile.TemporaryDirectory() as d:

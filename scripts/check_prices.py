@@ -231,6 +231,7 @@ def main(argv=None) -> int:
     ap.add_argument("--only", help="check a single route id, e.g. HND")
     ap.add_argument("--no-alerts", action="store_true", help="do not send phone notifications")
     ap.add_argument("--test-alert", action="store_true", help="send one test notification and exit")
+    ap.add_argument("--save-raw", metavar="DIR", help="also save each raw response to DIR/serpapi_real_<id>.json (api key removed)")
     args = ap.parse_args(argv)
     load_dotenv(ROOT / ".env")
 
@@ -277,6 +278,11 @@ def main(argv=None) -> int:
             continue
         try:
             body = fetch_mock(route, rng) if args.mock else fetch_serpapi(route, origin, currency, key)
+            if args.save_raw:
+                raw = json.loads(json.dumps(body))
+                (raw.get("search_parameters") or {}).pop("api_key", None)
+                raw.get("search_metadata", {}).pop("json_endpoint", None)  # may embed account details
+                write_json(Path(args.save_raw) / f"serpapi_real_{rid.lower()}.json", raw)
             if not args.mock:
                 usage[month] = usage.get(month, 0) + 1
             snap = parse_response(body)

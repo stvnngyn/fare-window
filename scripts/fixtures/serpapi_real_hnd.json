@@ -1,0 +1,1059 @@
+{
+  "search_metadata": {
+    "id": "6b0bc96e92b329fa12e1207a",
+    "status": "Success",
+    "markdown_endpoint": "https://serpapi.com/searches/rlAKKD0mP_Go49Z0tRFshSk60AgzhTcA8_Mi8xk8AjM/6b0bc96e92b329fa12e1207a.md",
+    "created_at": "2026-11-29 06:42:54 UTC",
+    "processed_at": "2026-11-29 06:42:54 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=au&curr=AUD&tfs=CBwQAhoeEgoyMDI3LTAyLTEyagcIARIDU1lEcgcIARIDSE5EGh4SCjIwMjctMDItMjZqBwgBEgNITkRyBwgBEgNTWURAAUgBcAGYAQE&tfu=EgIIAQ",
+    "raw_html_file": "https://serpapi.com/searches/rlAKKD0mP_Go49Z0tRFshSk60AgzhTcA8_Mi8xk8AjM/6b0bc96e92b329fa12e1207a.html",
+    "prettify_html_file": "https://serpapi.com/searches/rlAKKD0mP_Go49Z0tRFshSk60AgzhTcA8_Mi8xk8AjM/6b0bc96e92b329fa12e1207a.prettify",
+    "total_time_taken": 2.29
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "au",
+    "type": "1",
+    "departure_id": "SYD",
+    "arrival_id": "HND",
+    "outbound_date": "2027-02-12",
+    "return_date": "2027-02-26",
+    "travel_class": 1,
+    "adults": 1,
+    "currency": "AUD"
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 10:20"
+          },
+          "arrival_airport": {
+            "name": "Incheon International Airport",
+            "id": "ICN",
+            "time": "2027-02-12 19:00"
+          },
+          "duration": 640,
+          "airplane": "Airbus A380",
+          "airline": "Korean Air",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
+          "travel_class": "Economy",
+          "flight_number": "KE 404",
+          "legroom": "33 in",
+          "extensions": [
+            "Above average legroom (33 in)",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 578 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Incheon International Airport",
+            "id": "ICN",
+            "time": "2027-02-12 21:30"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-12 23:25"
+          },
+          "duration": 115,
+          "airplane": "Airbus A330",
+          "airline": "Korean Air",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
+          "travel_class": "Economy",
+          "flight_number": "KE 755",
+          "legroom": "31 in",
+          "extensions": [
+            "Average legroom (31 in)",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 116 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 150,
+          "name": "Incheon International Airport",
+          "id": "ICN"
+        }
+      ],
+      "total_duration": 905,
+      "carbon_emissions": {
+        "this_flight": 695000,
+        "typical_for_this_route": 575000,
+        "difference_percent": 21
+      },
+      "price": 1366,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ3RMUlRRd05IeExSVGMxTlJvTENNcXFDQkFDR2dOQlZVUTRISEQxeFFVPSIsW1siU1lEIiwiMjAyNy0wMi0xMiIsIklDTiIsbnVsbCwiS0UiLCI0MDQiXSxbIklDTiIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIktFIiwiNzU1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 10:20"
+          },
+          "arrival_airport": {
+            "name": "Incheon International Airport",
+            "id": "ICN",
+            "time": "2027-02-12 19:00"
+          },
+          "duration": 640,
+          "airplane": "Airbus A380",
+          "airline": "Korean Air",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
+          "travel_class": "Economy",
+          "flight_number": "KE 404",
+          "legroom": "33 in",
+          "extensions": [
+            "Above average legroom (33 in)",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 578 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Incheon International Airport",
+            "id": "ICN",
+            "time": "2027-02-12 20:40"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-12 22:50"
+          },
+          "duration": 130,
+          "airplane": "Boeing 777",
+          "airline": "Korean Air",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
+          "travel_class": "Economy",
+          "flight_number": "KE 751",
+          "legroom": "33 in",
+          "extensions": [
+            "Above average legroom (33 in)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 120 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 100,
+          "name": "Incheon International Airport",
+          "id": "ICN"
+        }
+      ],
+      "total_duration": 870,
+      "carbon_emissions": {
+        "this_flight": 699000,
+        "typical_for_this_route": 575000,
+        "difference_percent": 22
+      },
+      "price": 1457,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KE.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ3RMUlRRd05IeExSVGMxTVJvTENOYnhDQkFDR2dOQlZVUTRISENlOVFVPSIsW1siU1lEIiwiMjAyNy0wMi0xMiIsIklDTiIsbnVsbCwiS0UiLCI0MDQiXSxbIklDTiIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIktFIiwiNzUxIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 11:30"
+          },
+          "arrival_airport": {
+            "name": "Ninoy Aquino International Airport",
+            "id": "MNL",
+            "time": "2027-02-12 16:45"
+          },
+          "duration": 495,
+          "airplane": "Airbus A330",
+          "airline": "Philippine Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/PR.png",
+          "travel_class": "Economy",
+          "flight_number": "PR 212",
+          "legroom": "32 in",
+          "extensions": [
+            "Above average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 372 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Ninoy Aquino International Airport",
+            "id": "MNL",
+            "time": "2027-02-12 19:10"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-13 00:15"
+          },
+          "duration": 245,
+          "airplane": "Airbus A321",
+          "airline": "Philippine Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/PR.png",
+          "travel_class": "Economy",
+          "flight_number": "PR 424",
+          "legroom": "31 in",
+          "extensions": [
+            "Average legroom (31 in)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "On-demand video",
+            "Carbon emissions estimate: 310 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 145,
+          "name": "Ninoy Aquino International Airport",
+          "id": "MNL"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 683000,
+        "typical_for_this_route": 575000,
+        "difference_percent": 19
+      },
+      "price": 1593,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/PR.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ3RRVWpJeE1ueFFValF5TkJvTENQN2JDUkFDR2dOQlZVUTRISEQvdXdZPSIsW1siU1lEIiwiMjAyNy0wMi0xMiIsIk1OTCIsbnVsbCwiUFIiLCIyMTIiXSxbIk1OTCIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIlBSIiwiNDI0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 15:50"
+          },
+          "arrival_airport": {
+            "name": "Singapore Changi Airport",
+            "id": "SIN",
+            "time": "2027-02-12 21:00"
+          },
+          "duration": 490,
+          "airplane": "Airbus A380",
+          "airline": "Singapore Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SQ.png",
+          "travel_class": "Economy",
+          "flight_number": "SQ 222",
+          "legroom": "32 in",
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 460 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Singapore Changi Airport",
+            "id": "SIN",
+            "time": "2027-02-12 22:55"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-13 06:20"
+          },
+          "duration": 385,
+          "airplane": "Boeing 777",
+          "airline": "Singapore Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SQ.png",
+          "travel_class": "Economy",
+          "flight_number": "SQ 636",
+          "legroom": "32 in",
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 448 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 115,
+          "name": "Singapore Changi Airport",
+          "id": "SIN"
+        }
+      ],
+      "total_duration": 990,
+      "carbon_emissions": {
+        "this_flight": 909000,
+        "typical_for_this_route": 575000,
+        "difference_percent": 58
+      },
+      "price": 1834,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SQ.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ3RUVVRJeU1ueFRVVFl6TmhvTENKeVlDeEFDR2dOQlZVUTRISENrdVFjPSIsW1siU1lEIiwiMjAyNy0wMi0xMiIsIlNJTiIsbnVsbCwiU1EiLCIyMjIiXSxbIlNJTiIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIlNRIiwiNjM2Il1dXQ=="
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 13:25"
+          },
+          "arrival_airport": {
+            "name": "Singapore Changi Airport",
+            "id": "SIN",
+            "time": "2027-02-12 18:40"
+          },
+          "duration": 495,
+          "airplane": "Boeing 787",
+          "airline": "Scoot",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TR.png",
+          "travel_class": "Economy",
+          "flight_number": "TR 41",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Carbon emissions estimate: 346 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Singapore Changi Airport",
+            "id": "SIN",
+            "time": "2027-02-13 17:35"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-14 01:00"
+          },
+          "duration": 385,
+          "airplane": "Boeing 787",
+          "airline": "Scoot",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TR.png",
+          "travel_class": "Economy",
+          "flight_number": "TR 804",
+          "legroom": "31 in",
+          "extensions": [
+            "Average legroom (31 in)",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Carbon emissions estimate: 284 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 1375,
+          "name": "Singapore Changi Airport",
+          "id": "SIN"
+        }
+      ],
+      "total_duration": 2255,
+      "carbon_emissions": {
+        "this_flight": 631000,
+        "typical_for_this_route": 575000,
+        "difference_percent": 10
+      },
+      "price": 1138,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TR.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ3BVVWpReGZGUlNPREEwR2dzSWlQa0dFQUlhQTBGVlJEZ2NjT0hQQkE9PSIsW1siU1lEIiwiMjAyNy0wMi0xMiIsIlNJTiIsbnVsbCwiVFIiLCI0MSJdLFsiU0lOIiwiMjAyNy0wMi0xMyIsIkhORCIsbnVsbCwiVFIiLCI4MDQiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 21:30"
+          },
+          "arrival_airport": {
+            "name": "Shanghai Pudong International Airport",
+            "id": "PVG",
+            "time": "2027-02-13 05:00"
+          },
+          "duration": 630,
+          "airplane": "Airbus A330",
+          "airline": "China Eastern",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+          "travel_class": "Economy",
+          "flight_number": "MU 736",
+          "legroom": "32 in",
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 479 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Shanghai Hongqiao International Airport",
+            "id": "SHA",
+            "time": "2027-02-13 09:35"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-13 13:30"
+          },
+          "duration": 175,
+          "airplane": "Airbus A330",
+          "airline": "China Eastern",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+          "travel_class": "Economy",
+          "flight_number": "MU 537",
+          "legroom": "31 in",
+          "extensions": [
+            "Average legroom (31 in)",
+            "Free Wi-Fi",
+            "In-seat USB outlet",
+            "On-demand video",
+            "Carbon emissions estimate: 135 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 275,
+          "name": "Shanghai Hongqiao International Airport",
+          "id": "PVG"
+        }
+      ],
+      "total_duration": 1080,
+      "carbon_emissions": {
+        "this_flight": 614000,
+        "typical_for_this_route": 575000,
+        "difference_percent": 7
+      },
+      "price": 1630,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/MU.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ3ROVlRjek5ueE5WVFV6TnhvTENKSDVDUkFDR2dOQlZVUTRISEN6endZPSIsW1siU1lEIiwiMjAyNy0wMi0xMiIsIlBWRyIsbnVsbCwiTVUiLCI3MzYiXSxbIlNIQSIsIjIwMjctMDItMTMiLCJITkQiLG51bGwsIk1VIiwiNTM3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 08:05"
+          },
+          "arrival_airport": {
+            "name": "Singapore Changi Airport",
+            "id": "SIN",
+            "time": "2027-02-12 13:05"
+          },
+          "duration": 480,
+          "airplane": "Boeing 777",
+          "airline": "Singapore Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SQ.png",
+          "travel_class": "Economy",
+          "flight_number": "SQ 212",
+          "legroom": "32 in",
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 511 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Singapore Changi Airport",
+            "id": "SIN",
+            "time": "2027-02-12 14:05"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-12 21:40"
+          },
+          "duration": 395,
+          "airplane": "Airbus A350",
+          "airline": "Singapore Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SQ.png",
+          "travel_class": "Economy",
+          "flight_number": "SQ 634",
+          "legroom": "32 in",
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 326 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 60,
+          "name": "Singapore Changi Airport",
+          "id": "SIN"
+        }
+      ],
+      "total_duration": 935,
+      "carbon_emissions": {
+        "this_flight": 838000,
+        "typical_for_this_route": 575000,
+        "difference_percent": 46
+      },
+      "price": 1912,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SQ.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ3RUVVRJeE1ueFRVVFl6TkJvTENOUFZDeEFDR2dOQlZVUTRISENXNGdjPSIsW1siU1lEIiwiMjAyNy0wMi0xMiIsIlNJTiIsbnVsbCwiU1EiLCIyMTIiXSxbIlNJTiIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIlNRIiwiNjM0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 12:25"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-12 20:15"
+          },
+          "duration": 590,
+          "airplane": "Boeing 787",
+          "airline": "ANA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+          "travel_class": "Economy",
+          "flight_number": "NH 890",
+          "ticket_also_sold_by": [
+            "Virgin Australia"
+          ],
+          "legroom": "34 in",
+          "extensions": [
+            "Above average legroom (34 in)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 509 kg"
+          ],
+          "plane_and_crew_by": "Air Japan"
+        }
+      ],
+      "total_duration": 590,
+      "carbon_emissions": {
+        "this_flight": 510000,
+        "typical_for_this_route": 575000,
+        "difference_percent": -11
+      },
+      "price": 2176,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ1ZPU0RnNU1Cb0xDTlNqRFJBQ0dnTkJWVVE0SEhDbDZ3Zz0iLFtbIlNZRCIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIk5IIiwiODkwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 12:00"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-12 20:00"
+          },
+          "duration": 600,
+          "airplane": "Airbus A330",
+          "airline": "Qantas",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QF.png",
+          "travel_class": "Economy",
+          "flight_number": "QF 59",
+          "legroom": "31 in",
+          "extensions": [
+            "Average legroom (31 in)",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 472 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "total_duration": 600,
+      "carbon_emissions": {
+        "this_flight": 473000,
+        "typical_for_this_route": 575000,
+        "difference_percent": -18
+      },
+      "price": 2210,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QF.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ1JSUmpVNUdnc0k5cjBORUFJYUEwRlZSRGdjY09QOENBPT0iLFtbIlNZRCIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIlFGIiwiNTkiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 21:45"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-13 05:20"
+          },
+          "duration": 575,
+          "airplane": "Boeing 787",
+          "airline": "ANA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+          "travel_class": "Economy",
+          "flight_number": "NH 880",
+          "ticket_also_sold_by": [
+            "Virgin Australia"
+          ],
+          "legroom": "34 in",
+          "extensions": [
+            "Above average legroom (34 in)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 509 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 575,
+      "carbon_emissions": {
+        "this_flight": 510000,
+        "typical_for_this_route": 575000,
+        "difference_percent": -11
+      },
+      "price": 2459,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ1ZPU0RnNE1Cb0xDT0NBRHhBQ0dnTkJWVVE0SEhDNi9naz0iLFtbIlNZRCIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIk5IIiwiODgwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 09:25"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-12 17:10"
+          },
+          "duration": 585,
+          "airplane": "Boeing 787",
+          "airline": "JAL",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JL.png",
+          "travel_class": "Economy",
+          "flight_number": "JL 52",
+          "legroom": "33 in",
+          "extensions": [
+            "Above average legroom (33 in)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 468 kg"
+          ]
+        }
+      ],
+      "total_duration": 585,
+      "carbon_emissions": {
+        "this_flight": 469000,
+        "typical_for_this_route": 575000,
+        "difference_percent": -18
+      },
+      "price": 2747,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JL.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ1JLVERVeUdnc0lqT0lRRUFJYUEwRlZSRGdjY0xpVUN3PT0iLFtbIlNZRCIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIkpMIiwiNTIiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sydney Airport",
+            "id": "SYD",
+            "time": "2027-02-12 21:30"
+          },
+          "arrival_airport": {
+            "name": "Haneda Airport",
+            "id": "HND",
+            "time": "2027-02-13 05:25"
+          },
+          "duration": 595,
+          "airplane": "Airbus A330",
+          "airline": "Qantas",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QF.png",
+          "travel_class": "Economy",
+          "flight_number": "QF 25",
+          "legroom": "31 in",
+          "extensions": [
+            "Average legroom (31 in)",
+            "In-seat USB outlet",
+            "On-demand video",
+            "Carbon emissions estimate: 490 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 595,
+      "carbon_emissions": {
+        "this_flight": 490000,
+        "typical_for_this_route": 575000,
+        "difference_percent": -15
+      },
+      "price": 2966,
+      "type": "Round trip",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QF.png",
+      "departure_token": "WyJDalJJVG5FNVNIUlJURFZ4YWtGQlVUQkRNMUZDUnkwdExTMHRMUzF2YTJweE15MXVNa0ZCUVVGQlIzTk1lVmM0UnpCS1RsVkJFZ1JSUmpJMUdnc0l4b3dTRUFJYUEwRlZSRGdjY1BLRkRBPT0iLFtbIlNZRCIsIjIwMjctMDItMTIiLCJITkQiLG51bGwsIlFGIiwiMjUiXV1d"
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 1138,
+    "price_level": "typical",
+    "typical_price_range": [
+      820,
+      1250
+    ],
+    "price_history": [
+      [
+        1790690400,
+        1327
+      ],
+      [
+        1790776800,
+        1327
+      ],
+      [
+        1790863200,
+        1264
+      ],
+      [
+        1790949600,
+        1263
+      ],
+      [
+        1791036000,
+        1329
+      ],
+      [
+        1791118800,
+        1327
+      ],
+      [
+        1791205200,
+        1324
+      ],
+      [
+        1791291600,
+        1322
+      ],
+      [
+        1791378000,
+        1325
+      ],
+      [
+        1791464400,
+        1323
+      ],
+      [
+        1791550800,
+        1321
+      ],
+      [
+        1791637200,
+        1321
+      ],
+      [
+        1791723600,
+        1321
+      ],
+      [
+        1791810000,
+        1209
+      ],
+      [
+        1791896400,
+        1319
+      ],
+      [
+        1791982800,
+        1320
+      ],
+      [
+        1792069200,
+        1326
+      ],
+      [
+        1792155600,
+        1326
+      ],
+      [
+        1792242000,
+        1327
+      ],
+      [
+        1792328400,
+        1323
+      ],
+      [
+        1792414800,
+        1321
+      ],
+      [
+        1792501200,
+        1209
+      ],
+      [
+        1792587600,
+        1317
+      ],
+      [
+        1792674000,
+        1324
+      ],
+      [
+        1792760400,
+        1324
+      ],
+      [
+        1792846800,
+        1324
+      ],
+      [
+        1792933200,
+        1322
+      ],
+      [
+        1793019600,
+        1320
+      ],
+      [
+        1793106000,
+        1319
+      ],
+      [
+        1793192400,
+        1317
+      ],
+      [
+        1793278800,
+        1319
+      ],
+      [
+        1793365200,
+        1321
+      ],
+      [
+        1793451600,
+        1321
+      ],
+      [
+        1793538000,
+        1320
+      ],
+      [
+        1793624400,
+        1333
+      ],
+      [
+        1793710800,
+        1331
+      ],
+      [
+        1793797200,
+        1240
+      ],
+      [
+        1793883600,
+        1241
+      ],
+      [
+        1793970000,
+        1254
+      ],
+      [
+        1794056400,
+        1254
+      ],
+      [
+        1794142800,
+        1253
+      ],
+      [
+        1794229200,
+        1251
+      ],
+      [
+        1794315600,
+        1251
+      ],
+      [
+        1794402000,
+        1251
+      ],
+      [
+        1794488400,
+        1260
+      ],
+      [
+        1794574800,
+        1260
+      ],
+      [
+        1794661200,
+        1260
+      ],
+      [
+        1794747600,
+        1259
+      ],
+      [
+        1794834000,
+        1261
+      ],
+      [
+        1794920400,
+        1263
+      ],
+      [
+        1795006800,
+        1264
+      ],
+      [
+        1795093200,
+        1264
+      ],
+      [
+        1795179600,
+        1215
+      ],
+      [
+        1795266000,
+        1220
+      ],
+      [
+        1795352400,
+        1214
+      ],
+      [
+        1795438800,
+        1215
+      ],
+      [
+        1795525200,
+        1141
+      ],
+      [
+        1795611600,
+        1141
+      ],
+      [
+        1795698000,
+        1136
+      ],
+      [
+        1795784400,
+        1137
+      ],
+      [
+        1795870800,
+        1138
+      ]
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "SYD",
+            "name": "Sydney Airport"
+          },
+          "city": "Sydney",
+          "country": "Australia",
+          "country_code": "AU",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv_5yBmtOWwa08eIbTc_RUZQ9vSh__CE8_fkK8-LyVB29mB5FtdOjIaE_xLri4REMijNrBd1XGW7MUNA",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPdsoXNsip15P8UZRTG3U7kaduxFjaMb01CcKiLeWVx6qTHF0_o43H4KQFFHIgbyLKBnkNTh-4ofS1X2iuG1FEB8TAtoeVgqD9ZUApr4s"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "HND",
+            "name": "Haneda Airport"
+          },
+          "city": "Tokyo",
+          "country": "Japan",
+          "country_code": "JP",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqHkzEeI2bSglPzmSGZL7bxXmn0wJgOn2ZtEN8I47uBnzY1CnHzGtD-YseJXqyexcAcw_uJp-D5HTkCg",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLnIToEgwiM_jV3cbw5eQZoUAIg6XqdrJAiClDyyg0w-JBSRN5ZeOT-iFb3SvwkwP1uoBCmT-gKE5VcyCYf-xq4guL4NAFICSaNyOnYOA"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "HND",
+            "name": "Haneda Airport"
+          },
+          "city": "Tokyo",
+          "country": "Japan",
+          "country_code": "JP",
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqHkzEeI2bSglPzmSGZL7bxXmn0wJgOn2ZtEN8I47uBnzY1CnHzGtD-YseJXqyexcAcw_uJp-D5HTkCg",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLnIToEgwiM_jV3cbw5eQZoUAIg6XqdrJAiClDyyg0w-JBSRN5ZeOT-iFb3SvwkwP1uoBCmT-gKE5VcyCYf-xq4guL4NAFICSaNyOnYOA"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "SYD",
+            "name": "Sydney Airport"
+          },
+          "city": "Sydney",
+          "country": "Australia",
+          "country_code": "AU",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv_5yBmtOWwa08eIbTc_RUZQ9vSh__CE8_fkK8-LyVB29mB5FtdOjIaE_xLri4REMijNrBd1XGW7MUNA",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPdsoXNsip15P8UZRTG3U7kaduxFjaMb01CcKiLeWVx6qTHF0_o43H4KQFFHIgbyLKBnkNTh-4ofS1X2iuG1FEB8TAtoeVgqD9ZUApr4s"
+        }
+      ]
+    }
+  ]
+}
