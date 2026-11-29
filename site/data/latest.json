@@ -185,9 +185,731 @@
           "arrives": "2027-02-12 20:15"
         }
       ],
-      "checked_at": "2026-11-29T06:42:57+00:00"
+      "checked_at": "2026-11-29T06:56:32+00:00"
+    },
+    "LHR": {
+      "lowest": 1515,
+      "price_level": "typical",
+      "typical_range": [
+        1400,
+        1950
+      ],
+      "options": [
+        {
+          "price": 1515,
+          "airline": "China Southern",
+          "airline_code": "CZ",
+          "airlines": [
+            "China Southern"
+          ],
+          "flight_numbers": [
+            "CZ 302",
+            "CZ 303"
+          ],
+          "layovers": [
+            {
+              "id": "CAN",
+              "name": "Guangzhou Baiyun International Airport",
+              "minutes": 490,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1835,
+          "departs": "2027-05-03 21:45",
+          "arrives": "2027-05-04 19:20"
+        },
+        {
+          "price": 1721,
+          "airline": "Etihad",
+          "airline_code": "EY",
+          "airlines": [
+            "Etihad"
+          ],
+          "flight_numbers": [
+            "EY 451",
+            "EY 61"
+          ],
+          "layovers": [
+            {
+              "id": "AUH",
+              "name": "Zayed International Airport",
+              "minutes": 135,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1460,
+          "departs": "2027-05-03 15:40",
+          "arrives": "2027-05-04 07:00"
+        },
+        {
+          "price": 1721,
+          "airline": "Etihad",
+          "airline_code": "EY",
+          "airlines": [
+            "Etihad"
+          ],
+          "flight_numbers": [
+            "EY 455",
+            "EY 63"
+          ],
+          "layovers": [
+            {
+              "id": "AUH",
+              "name": "Zayed International Airport",
+              "minutes": 175,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1495,
+          "departs": "2027-05-03 20:50",
+          "arrives": "2027-05-04 12:45"
+        },
+        {
+          "price": 1779,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 1",
+            "QR 11"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 90,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1415,
+          "departs": "2027-05-03 15:50",
+          "arrives": "2027-05-04 06:25"
+        },
+        {
+          "price": 1779,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 1",
+            "QR 105"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 90,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1415,
+          "departs": "2027-05-03 15:50",
+          "arrives": "2027-05-04 06:25"
+        },
+        {
+          "price": 1780,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 3",
+            "QR 3"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 135,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1460,
+          "departs": "2027-05-03 21:55",
+          "arrives": "2027-05-04 13:15"
+        },
+        {
+          "price": 1785,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "British Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 1",
+            "BA 126"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 95,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1425,
+          "departs": "2027-05-03 15:50",
+          "arrives": "2027-05-04 06:35"
+        },
+        {
+          "price": 1789,
+          "airline": "Qatar Airways",
+          "airline_code": "QR",
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "flight_numbers": [
+            "QR 909",
+            "QR 3"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 240,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1565,
+          "departs": "2027-05-03 20:10",
+          "arrives": "2027-05-04 13:15"
+        }
+      ],
+      "checked_at": "2026-11-29T06:56:38+00:00"
+    },
+    "CDG": {
+      "lowest": 1675,
+      "price_level": "low",
+      "typical_range": [
+        1850,
+        2750
+      ],
+      "options": [
+        {
+          "price": 1675,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 1",
+            "QR 41"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 120,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1420,
+          "departs": "2027-06-09 15:50",
+          "arrives": "2027-06-10 07:30"
+        },
+        {
+          "price": 1675,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 3",
+            "QR 39"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 170,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1470,
+          "departs": "2027-06-09 21:55",
+          "arrives": "2027-06-10 14:25"
+        },
+        {
+          "price": 1685,
+          "airline": "Qatar Airways",
+          "airline_code": "QR",
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "flight_numbers": [
+            "QR 909",
+            "QR 39"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 275,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1575,
+          "departs": "2027-06-09 20:10",
+          "arrives": "2027-06-10 14:25"
+        },
+        {
+          "price": 1716,
+          "airline": "Turkish Airlines",
+          "airline_code": "TK",
+          "airlines": [
+            "Turkish Airlines"
+          ],
+          "flight_numbers": [
+            "TK 23",
+            "TK 23",
+            "TK 1825"
+          ],
+          "layovers": [
+            {
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 110,
+              "overnight": false
+            },
+            {
+              "id": "IST",
+              "name": "Istanbul Airport",
+              "minutes": 60,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1575,
+          "departs": "2027-06-09 20:50",
+          "arrives": "2027-06-10 15:05"
+        },
+        {
+          "price": 2031,
+          "airline": "China Southern",
+          "airline_code": "CZ",
+          "airlines": [
+            "China Southern"
+          ],
+          "flight_numbers": [
+            "CZ 8092",
+            "CZ 347"
+          ],
+          "layovers": [
+            {
+              "id": "CAN",
+              "name": "Guangzhou Baiyun International Airport",
+              "minutes": 170,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1510,
+          "departs": "2027-06-09 14:10",
+          "arrives": "2027-06-10 07:20"
+        },
+        {
+          "price": 2057,
+          "airline": "Qantas",
+          "airline_code": "QF",
+          "airlines": [
+            "Qantas"
+          ],
+          "flight_numbers": [
+            "QF 33",
+            "QF 33"
+          ],
+          "layovers": [
+            {
+              "id": "PER",
+              "name": "Perth Airport",
+              "minutes": 155,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1480,
+          "departs": "2027-06-09 14:05",
+          "arrives": "2027-06-10 06:45"
+        },
+        {
+          "price": 2078,
+          "airline": "Qantas",
+          "airline_code": "QF",
+          "airlines": [
+            "Air France",
+            "Qantas"
+          ],
+          "flight_numbers": [
+            "QF 1",
+            "AF 257"
+          ],
+          "layovers": [
+            {
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 65,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1380,
+          "departs": "2027-06-09 14:55",
+          "arrives": "2027-06-10 05:55"
+        },
+        {
+          "price": 2104,
+          "airline": "Emirates",
+          "airline_code": "EK",
+          "airlines": [
+            "Emirates"
+          ],
+          "flight_numbers": [
+            "EK 417",
+            "EK 73"
+          ],
+          "layovers": [
+            {
+              "id": "DXB",
+              "name": "Dubai International Airport",
+              "minutes": 230,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1525,
+          "departs": "2027-06-09 20:10",
+          "arrives": "2027-06-10 13:35"
+        }
+      ],
+      "checked_at": "2026-11-29T06:56:41+00:00"
+    },
+    "LAX": {
+      "lowest": 1076,
+      "price_level": "low",
+      "typical_range": [
+        1150,
+        2200
+      ],
+      "options": [
+        {
+          "price": 1076,
+          "airline": "Fiji Airways",
+          "airline_code": "FJ",
+          "airlines": [
+            "Fiji Airways"
+          ],
+          "flight_numbers": [
+            "FJ 910",
+            "FJ 810"
+          ],
+          "layovers": [
+            {
+              "id": "NAN",
+              "name": "Nadi International Airport",
+              "minutes": 145,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1010,
+          "departs": "2027-04-14 13:15",
+          "arrives": "2027-04-14 13:05"
+        },
+        {
+          "price": 1253,
+          "airline": "United",
+          "airline_code": "UA",
+          "airlines": [
+            "United"
+          ],
+          "flight_numbers": [
+            "UA 842"
+          ],
+          "layovers": [],
+          "total_minutes": 820,
+          "departs": "2027-04-14 09:20",
+          "arrives": "2027-04-14 06:00"
+        },
+        {
+          "price": 1261,
+          "airline": "United",
+          "airline_code": "UA",
+          "airlines": [
+            "United"
+          ],
+          "flight_numbers": [
+            "UA 870",
+            "UA 1457"
+          ],
+          "layovers": [
+            {
+              "id": "SFO",
+              "name": "San Francisco International Airport",
+              "minutes": 120,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1043,
+          "departs": "2027-04-14 10:10",
+          "arrives": "2027-04-14 10:33"
+        },
+        {
+          "price": 1683,
+          "airline": "Delta",
+          "airline_code": "DL",
+          "airlines": [
+            "Delta"
+          ],
+          "flight_numbers": [
+            "DL 40"
+          ],
+          "layovers": [],
+          "total_minutes": 830,
+          "departs": "2027-04-14 09:15",
+          "arrives": "2027-04-14 06:05"
+        },
+        {
+          "price": 2227,
+          "airline": "American",
+          "airline_code": "AA",
+          "airlines": [
+            "American"
+          ],
+          "flight_numbers": [
+            "AA 72"
+          ],
+          "layovers": [],
+          "total_minutes": 830,
+          "departs": "2027-04-14 09:10",
+          "arrives": "2027-04-14 06:00"
+        }
+      ],
+      "checked_at": "2026-11-29T06:56:42+00:00"
+    },
+    "FCO": {
+      "lowest": 1432,
+      "price_level": "low",
+      "typical_range": [
+        1900,
+        2600
+      ],
+      "options": [
+        {
+          "price": 1432,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 3",
+            "QR 113"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 610,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1860,
+          "departs": "2027-09-02 21:55",
+          "arrives": "2027-09-03 20:55"
+        },
+        {
+          "price": 1477,
+          "airline": "Turkish Airlines",
+          "airline_code": "TK",
+          "airlines": [
+            "Turkish Airlines"
+          ],
+          "flight_numbers": [
+            "TK 23",
+            "TK 23",
+            "TK 1865"
+          ],
+          "layovers": [
+            {
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 110,
+              "overnight": false
+            },
+            {
+              "id": "IST",
+              "name": "Istanbul Airport",
+              "minutes": 60,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1510,
+          "departs": "2027-09-02 20:50",
+          "arrives": "2027-09-03 14:00"
+        },
+        {
+          "price": 1740,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 3",
+            "QR 131"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 210,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1460,
+          "departs": "2027-09-02 21:55",
+          "arrives": "2027-09-03 14:15"
+        },
+        {
+          "price": 1976,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 1",
+            "QR 115"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 165,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1415,
+          "departs": "2027-09-02 15:50",
+          "arrives": "2027-09-03 07:25"
+        },
+        {
+          "price": 2056,
+          "airline": "Qatar Airways",
+          "airline_code": "QR",
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "flight_numbers": [
+            "QR 909",
+            "QR 131"
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 220,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1470,
+          "departs": "2027-09-02 21:45",
+          "arrives": "2027-09-03 14:15"
+        },
+        {
+          "price": 2187,
+          "airline": "Etihad",
+          "airline_code": "EY",
+          "airlines": [
+            "Etihad"
+          ],
+          "flight_numbers": [
+            "EY 455",
+            "EY 83"
+          ],
+          "layovers": [
+            {
+              "id": "AUH",
+              "name": "Zayed International Airport",
+              "minutes": 535,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1770,
+          "departs": "2027-09-02 20:50",
+          "arrives": "2027-09-03 18:20"
+        },
+        {
+          "price": 2227,
+          "airline": "Etihad",
+          "airline_code": "EY",
+          "airlines": [
+            "Etihad"
+          ],
+          "flight_numbers": [
+            "EY 451",
+            "EY 85"
+          ],
+          "layovers": [
+            {
+              "id": "AUH",
+              "name": "Zayed International Airport",
+              "minutes": 130,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 1365,
+          "departs": "2027-09-02 15:40",
+          "arrives": "2027-09-03 06:25"
+        },
+        {
+          "price": 2287,
+          "airline": "Qantas",
+          "airline_code": "QF",
+          "airlines": [
+            "Condor",
+            "Qantas"
+          ],
+          "flight_numbers": [
+            "QF 11",
+            "DE 2081",
+            "DE 4200"
+          ],
+          "layovers": [
+            {
+              "id": "LAX",
+              "name": "Los Angeles International Airport",
+              "minutes": 585,
+              "overnight": false
+            },
+            {
+              "id": "FRA",
+              "name": "Frankfurt Airport",
+              "minutes": 465,
+              "overnight": false
+            }
+          ],
+          "total_minutes": 2650,
+          "departs": "2027-09-02 10:20",
+          "arrives": "2027-09-03 22:30"
+        }
+      ],
+      "checked_at": "2026-11-29T06:56:45+00:00"
+    },
+    "JFK": {
+      "error": "Google Flights hasn't returned any results for this query."
     }
   },
   "source": "live",
-  "updated_at": "2026-11-29T06:42:57+00:00"
+  "updated_at": "2026-11-29T06:57:02+00:00"
 }
