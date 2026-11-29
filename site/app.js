@@ -28,8 +28,29 @@ const flightsLink = r => r.outbound
   ? `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from SYD to ${r.id} on ${r.outbound} through ${r.ret}`)}&curr=AUD`
   : "https://www.google.com/travel/flights";
 
+// "today 7:57am", "yesterday 7:57am" or "27 Nov, 7:57am", in the viewer's time zone
+const when = iso => {
+  if (!iso) return "";
+  const d = new Date(iso), day = x => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const time = d.toLocaleTimeString("en-AU", { hour: "numeric", minute: "2-digit" }).replace(/\s/g, "").toLowerCase();
+  const diff = Math.round((day(new Date()) - day(d)) / 864e5);
+  return diff === 0 ? `today ${time}` : diff === 1 ? `yesterday ${time}` : `${d.toLocaleDateString("en-AU", { day: "numeric", month: "short" })}, ${time}`;
+};
+const STALE_HOURS = 30; // the check runs daily, so anything older means a run was missed
+const isStale = r => r.checkedAt && (Date.now() - new Date(r.checkedAt)) / 36e5 > STALE_HOURS;
+const explainError = e =>
+  /not checked yet/i.test(e) ? "This route hasn't been checked yet. It will be picked up in the next daily run."
+  : /hasn't returned any results/i.test(e) ? "Google Flights has no fares for these dates. Usually that means they're too far ahead: airlines open bookings about 11 months out, so this should start working on its own."
+  : /limit/i.test(e) ? "The monthly search allowance ran out. Checks resume on the 1st."
+  : "The last check didn't work. It will try again in the next daily run.";
+const stopTags = it => {
+  const t = [];
+  it.stops.filter(s => s.night).forEach(s => t.push(`<span class="chip warn">Overnight in ${esc(s.c)}</span>`));
+  it.stops.filter(s => s.move).forEach(s => t.push(`<span class="chip bad">Airport change ${esc(s.move.from)} → ${esc(s.move.to)}</span>`));
+  return t;
+};
 const signalChip = s => s === "low" ? '<span class="chip good">Low for this route</span>' : s === "high" ? '<span class="chip bad">Above usual</span>' : '<span class="chip plain">Typical</span>';
-const stopFriendly = it => it.stops.some(s => STOPS[s.c] && s.h >= STOPS[s.c].minH);
+const stopFriendly = it => it.stops.some(s => s.night || (STOPS[s.c] && s.h >= STOPS[s.c].minH));
 const pointsFor = (it, r) => (EARN[it.a] || []).map(k => {
   const p = PROGRAMMES[k]; const pts = Math.round((r.miles || 0) * 2 * p.rate / 100) * 100;
   return { ...p, key: k, pts, sc: p.sc ? Math.round((r.miles || 0) * 2 / 1000 * 4.5 / 5) * 5 : null };
@@ -42,6 +63,7 @@ const valueScore = (it, r) => { // lower is better: price, minus rough points va
 
 // Adds the derived numbers every view needs: percentiles, 7-day change, signal.
 function finish(r){
+  if (r.now == null) { r.signal = null; r.it = []; return r; }
   const h = r.hist.length ? r.hist : [r.now];
   const sorted = [...h].sort((a,b) => a - b), n = sorted.length;
   r.min = sorted[0]; r.max = sorted[n - 1]; r.med = sorted[Math.floor(n / 2)];
@@ -63,24 +85,42 @@ async function getJSON(path){
 async function loadLive(){
   const [watch, latest] = await Promise.all([getJSON("data/watchlist.json"), getJSON("data/latest.json")]);
   const routes = await Promise.all(watch.routes.map(async w => {
-    const snap = latest.routes[w.id];
-    if (!snap || snap.lowest == null) return null;
+    const snap = latest.routes[w.id] || null;
+    const hasFares = !!snap && snap.lowest != null;
     let history = [];
-    try { history = await getJSON(`data/history/${w.id}.json`); } catch(e) {}
+    if (hasFares) { try { history = await getJSON(`data/history/${w.id}.json`); } catch(e) {} }
     return {
       id: w.id, city: w.city, miles: w.miles, outbound: w.outbound, ret: w.return, target: w.target ?? null,
       dates: dateRange(w.outbound, w.return),
       hist: history.map(p => p.lowest), histDates: history.map(p => p.date),
-      now: snap.lowest, typical: snap.typical_range || null, priceLevel: snap.price_level || null,
-      checkedAt: snap.checked_at,
-      it: (snap.options || []).map(o => ({
-        a: o.airline_code, name: o.airline, f: o.flight_numbers.join(" · "),
-        stops: o.layovers.map(l => ({ c: l.id, h: l.minutes / 60, name: l.name })),
-        dur: o.total_minutes / 60, price: o.price
-      }))
+      now: hasFares ? snap.lowest : null, typical: snap?.typical_range || null, priceLevel: snap?.price_level || null,
+      checkedAt: snap?.checked_at || null,
+      error: snap ? snap.error || null : "Not checked yet",
+      failedAt: snap?.failed_at || null,
+      it: (hasFares ? snap.options || [] : []).map(liveItin)
     };
   }));
-  return { routes: routes.filter(Boolean), mode: latest.source === "mock" ? "mock" : "live", updatedAt: latest.updated_at };
+  return { routes, mode: latest.source === "mock" ? "mock" : "live", updatedAt: latest.updated_at };
+}
+
+// Points go to the airline that actually flies the longest leg, when content.js knows it.
+// Otherwise (or for older data without segments) they go to the airline on the ticket.
+function codeForName(name){
+  const n = (name || "").toLowerCase();
+  return Object.keys(AIRLINES).find(k => AIRLINES[k].n.toLowerCase() === n) || null;
+}
+function liveItin(o){
+  const segs = o.segments || [];
+  const longest = segs.reduce((a, s) => (!a || s.minutes > a.minutes) ? s : a, null);
+  const opCode = longest && longest.operated_by ? codeForName(longest.operated_by) : null;
+  const carriers = segs.length ? [...new Set(segs.map(s => s.airline))] : (o.airlines || [o.airline]);
+  const flownBy = [...new Set(segs.filter(s => s.operated_by).map(s => s.operated_by))];
+  return {
+    a: opCode || (longest ? longest.code : o.airline_code), name: o.airline, f: o.flight_numbers.join(" · "),
+    carriers, flownBy, pointsVia: longest ? (longest.operated_by || longest.airline) : o.airline,
+    stops: o.layovers.map(l => ({ c: l.id, h: l.minutes / 60, name: l.name, night: !!l.overnight, move: l.airport_change || null })),
+    dur: o.total_minutes / 60, price: o.price
+  };
 }
 
 // ---------- Charts ----------
@@ -95,7 +135,8 @@ function spark(h, w = 300, ht = 28){
 
 function chart(r){
   if (r.hist.length < 2) return '<p class="empty">Price history builds up from the first daily check. The chart appears after the second day.</p>';
-  const W = 640, H = 220, L = 52, R = 14, T = 14, B = 28;
+  const narrow = window.innerWidth < 560; // a smaller drawing keeps the labels readable on phones
+  const W = narrow ? 360 : 640, H = narrow ? 200 : 220, L = 52, R = 14, T = 14, B = 28;
   const tgt = target(r);
   const vals = r.hist.concat(tgt ? [tgt] : [], [r.p25, r.p75]);
   let mn = Math.min(...vals), mx = Math.max(...vals);
@@ -137,19 +178,48 @@ function renderBanner(){
 
 function renderRoutes(){
   $("#routes").innerHTML = state.routes.map(r => {
-    const tgt = target(r), below = tgt && r.now <= tgt;
+    const tgt = target(r), noFares = r.now == null, below = !noFares && tgt && r.now <= tgt;
     const delta = r.d7 == null ? "" : `<span class="mono delta ${r.d7 < 0 ? "down" : "up"}" style="font-size:12px">${r.d7 < 0 ? "▼" : "▲"} ${aud(Math.abs(r.d7))}</span>`;
-    return `<button class="route" aria-pressed="${r.id === state.route}" data-r="${r.id}">
+    const chips = noFares
+      ? `<span class="chip bad">${r.error === "Not checked yet" ? "Not checked yet" : "No fares found"}</span>`
+      : signalChip(r.signal) + (below ? '<span class="chip acc">Below your target</span>' : "")
+        + (r.error ? '<span class="chip bad">Last check failed</span>' : isStale(r) ? '<span class="chip warn">Out of date</span>' : "");
+    const checked = r.checkedAt ? `Checked ${when(r.checkedAt)}` : r.failedAt ? `Tried ${when(r.failedAt)}` : "";
+    return `<button class="route${noFares ? " failed" : ""}" aria-pressed="${r.id === state.route}" data-r="${r.id}">
       <div><div class="codes">SYD → ${r.id}</div><div class="city">${esc(r.city)} · ${esc(r.dates)}</div></div>
-      <div><div class="price">${aud(r.now)}</div><div class="meta">${delta}</div></div>
-      <div style="grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">${signalChip(r.signal)}${below ? '<span class="chip acc">Below your target</span>' : ""}</div>
+      <div><div class="price">${noFares ? "–" : aud(r.now)}</div><div class="meta">${delta}</div></div>
+      <div class="chips">${chips}</div>
+      ${checked && state.mode !== "sample" ? `<div class="checked">${checked}</div>` : ""}
       ${spark(r.hist)}
     </button>`;
   }).join("");
 }
 
+function ticketHead(r, right){
+  return `<div class="ticket">
+      <div>
+        <div class="leg"><span class="iata">SYD</span><span class="arrow" aria-hidden="true"></span><span class="iata">${r.id}</span></div>
+        <div class="sub">Sydney to ${esc(r.city)} · ${esc(r.dates)}${r.miles ? ` · ${r.miles.toLocaleString("en-AU")} miles each way` : ""}</div>
+      </div>${right}
+    </div>`;
+}
+
+function checkStatus(r){
+  if (state.mode === "sample") return "";
+  if (r.error) return `<div class="status bad"><strong>The last check failed${r.failedAt ? ` (${when(r.failedAt)})` : ""}.</strong> ${explainError(r.error)}
+      ${r.checkedAt ? ` The fares below are from the last check that worked, ${when(r.checkedAt)}.` : ""}<span class="mono raw">${esc(r.error)}</span></div>`;
+  if (isStale(r)) return `<div class="status warn"><strong>These fares are out of date.</strong> Last checked ${when(r.checkedAt)}; the daily check may have been missed.</div>`;
+  return r.checkedAt ? `<div class="status ok">Checked ${when(r.checkedAt)}. Prices change during the day, so confirm in Google Flights before booking.</div>` : "";
+}
+
 function renderOverview(){
   const r = route(), tgt = target(r);
+  if (r.now == null){
+    $("#overview").innerHTML = ticketHead(r, `<div class="now"><div class="label">Lowest return fare</div><div class="big">–</div></div>`)
+      + checkStatus(r)
+      + `<div class="alert-row"><a class="btn" href="${flightsLink(r)}" target="_blank" rel="noopener">Try it in Google Flights</a></div>`;
+    return;
+  }
   const vsMed = r.now - r.med;
   let advice;
   if (r.signal === "low") advice = ["Good time to book", `This fare is at the cheap end for this route${vsMed < 0 ? `, ${aud(Math.abs(vsMed))} under its usual price` : ""}. Fares this far out tend to rise as seats sell.`];
@@ -168,13 +238,8 @@ function renderOverview(){
         <a class="btn" href="${flightsLink(r)}" target="_blank" rel="noopener">Open in Google Flights</a></div>`;
 
   $("#overview").innerHTML = `
-    <div class="ticket">
-      <div>
-        <div class="leg"><span class="iata">SYD</span><span class="arrow" aria-hidden="true"></span><span class="iata">${r.id}</span></div>
-        <div class="sub">Sydney to ${esc(r.city)} · ${esc(r.dates)}${r.miles ? ` · ${r.miles.toLocaleString("en-AU")} miles each way` : ""}</div>
-      </div>
-      <div class="now"><div class="label">Lowest return fare</div><div class="big">${aud(r.now)}</div><div style="margin-top:4px">${signalChip(r.signal)}</div></div>
-    </div>
+    ${ticketHead(r, `<div class="now"><div class="label">Lowest return fare</div><div class="big">${aud(r.now)}</div><div style="margin-top:4px">${signalChip(r.signal)}</div></div>`)}
+    ${checkStatus(r)}
     <div class="stats">
       <div><div class="label">7-day change</div><div class="v delta ${r.d7 < 0 ? "down" : "up"}">${r.d7 == null ? "–" : (r.d7 < 0 ? "−" : "+") + aud(Math.abs(r.d7))}</div></div>
       <div><div class="label">Usual range</div><div class="v">${aud(r.p25)}–${aud(r.p75)}</div></div>
@@ -206,7 +271,7 @@ function sortedItins(){
 
 function renderItins(){
   const r = route(), list = sortedItins();
-  if (!r.it.length){ $("#itins").innerHTML = '<p class="empty">No flight options in the last check.</p>'; state.itin = null; return; }
+  if (!r.it.length){ $("#itins").innerHTML = `<p class="empty">${r.now == null ? "No flight options to show until a check finds fares for this route." : "No flight options in the last check."}</p>`; state.itin = null; return; }
   if (!list.length){ $("#itins").innerHTML = '<p class="empty">No options with a layover long enough to leave the airport on this route. Untick the filter to see all flights.</p>'; state.itin = null; return; }
   if (!list.includes(state.itin)) state.itin = list[0];
   const cheapest = Math.min(...r.it.map(i => i.price)), fastest = Math.min(...r.it.map(i => i.dur));
@@ -218,15 +283,27 @@ function renderItins(){
     if (it.price === cheapest) tags.push('<span class="chip good">Cheapest</span>');
     if (it.dur === fastest) tags.push('<span class="chip plain">Fastest</span>');
     if (it === best) tags.push('<span class="chip acc">Best value</span>');
-    if (stopFriendly(it)) tags.push('<span class="chip warn">Time to explore</span>');
+    if (stopFriendly(it) && !it.stops.some(s => s.night)) tags.push('<span class="chip warn">Time to explore</span>');
+    tags.push(...stopTags(it));
     const top = Math.max(0, ...pointsFor(it, r).map(p => p.pts));
+    const names = (it.carriers || [al.n]).join(" + ");
+    const flown = it.flownBy && it.flownBy.length ? `<div class="small">Flown by ${esc(it.flownBy.join(", "))}</div>` : "";
     return `<button class="itin" aria-pressed="${it === state.itin}" data-i="${r.it.indexOf(it)}">
-      <div class="c1"><div class="air">${esc(al.n)}</div><div class="small mono">${esc(it.f)}</div><div class="tags">${tags.join("")}</div></div>
+      <div class="c1"><div class="air">${esc(names)}</div>${flown}<div class="small mono">${esc(it.f)}</div><div class="tags">${tags.join("")}</div></div>
       <div class="c2"><div>${it.stops.length ? it.stops.length + " stop" + (it.stops.length > 1 ? "s" : "") : "Nonstop"} · ${hrs(it.dur)}</div><div class="small mono">${esc(via)}</div></div>
       <div class="c3"><div class="small">Rating <strong class="mono" style="color:var(--ink)">${al.r ? al.r.overall.toFixed(1) : "–"}</strong></div><div class="small">${top ? `Earn up to <span class="mono">${top.toLocaleString("en-AU")}</span> pts` : "No earn data yet"}</div></div>
       <div class="p">${aud(it.price)}</div>
     </button>`;
   }).join("");
+}
+
+// Explains which airline the points estimate uses when more than one is involved.
+function mixedNote(it, al){
+  const many = (it.carriers || []).length > 1, codeshare = it.flownBy && it.flownBy.length;
+  if (!many && !codeshare) return "";
+  if (it.pointsVia && it.pointsVia !== al.n) // the operator isn't in content.js, so we fell back to the ticket
+    return `, the airline on the ticket (${esc(it.pointsVia)} flies it but has no earn data here yet)`;
+  return `, the airline flying the longest leg${codeshare ? ". On codeshares the airline on the ticket can set the earn instead, so check before you credit" : ""}`;
 }
 
 function renderInsights(){
@@ -236,10 +313,10 @@ function renderInsights(){
   const pointsHtml = pts.length
     ? `<div class="prog" style="padding-top:0"><span class="label">Programme</span><span class="label">Points</span><span class="label">Status</span></div>
        ${pts.map(p => `<div class="prog"><span class="n">${esc(p.n)}${p.note ? `<small>${esc(p.note)}</small>` : ""}</span><span class="mono">≈ ${p.pts.toLocaleString("en-AU")}</span><span class="mono">${p.sc ? "≈ " + p.sc + " SC" : "–"}</span></div>`).join("")}
-       <p class="note">Rough return estimates for a discount economy fare on ${esc(al.n)}${al.al ? ` (${esc(al.al)})` : ""}. Real earn depends on fare class and your tier.</p>`
-    : `<p class="empty">No points data for ${esc(al.n)} yet. Add it to EARN in content.js.</p>`;
+       <p class="note">Rough estimates, not exact: return trip, discount economy, credited to ${esc(al.n)}${al.al ? ` (${esc(al.al)})` : ""}${mixedNote(it, al)}. Real earn depends on fare class and your tier.</p>`
+    : `<p class="empty">No points data for ${esc(it.pointsVia || al.n)} yet. Add it to EARN in content.js.</p>`;
   const reviewHtml = al.r
-    ? `<div class="score"><span class="big">${al.r.overall.toFixed(1)}</span><span class="note" style="margin:0">out of 10 · economy, long haul</span></div>
+    ? `<div class="score"><span class="big">${al.r.overall.toFixed(1)}</span><span class="note" style="margin:0">out of 10 · economy, long haul</span><span class="chip warn">Placeholder scores</span></div>
        <div class="bars">${[["Seat comfort","seat"],["Food","food"],["Service","service"],["On time","ontime"]].map(([l,k]) =>
          `<div class="bar"><span>${l}</span><span class="track"><span class="fill" style="display:block;width:${al.r[k]*10}%"></span></span><span class="mono">${al.r[k].toFixed(1)}</span></div>`).join("")}</div>
        <blockquote>${esc(al.q)}</blockquote>`
@@ -257,9 +334,12 @@ function renderStopover(){
   const s = it.stops.reduce((a,b) => b.h > a.h ? b : a); // longest layover
   const g = STOPS[s.c];
   const layTotal = it.stops.reduce((a,b) => a + b.h, 0), flying = it.dur - layTotal;
+  const moves = it.stops.filter(x => x.move).map(x =>
+    `<div class="status bad"><strong>You change airports${STOPS[x.c] ? ` in ${esc(STOPS[x.c].city)}` : " on this stop"}.</strong> You land at ${esc(x.move.from)} and leave from ${esc(x.move.to)}${x.move.to_name ? ` (${esc(x.move.to_name)})` : ""}. Plan on clearing immigration, collecting bags, crossing the city and checking in again, inside ${hrs(x.h)}.</div>`).join("");
+  const night = s.night ? '<span class="chip warn">Overnight stop</span>' : "";
   if (!g){
-    el.innerHTML = `<div class="stop-head"><div><span class="label">Stopover guide · ${esc(s.c)}</span><h2>${esc(s.name || s.c)}, ${hrs(s.h)} on the ground</h2></div></div>
-      <p class="empty">No guide for ${esc(s.c)} yet. Add one to STOPS in content.js.</p>`;
+    el.innerHTML = `<div class="stop-head"><div><span class="label">Stopover guide · ${esc(s.c)}</span><h2>${esc(s.name || s.c)}, ${hrs(s.h)} on the ground</h2></div>${night}</div>
+      ${moves}<p class="empty">No guide for ${esc(s.c)} yet. Add one to STOPS in content.js.</p>`;
     return;
   }
   const canLeave = s.h >= g.minH;
@@ -269,8 +349,10 @@ function renderStopover(){
   el.innerHTML = `
     <div class="stop-head">
       <div><span class="label">Stopover guide · ${s.c}</span><h2>${g.city}, ${hrs(s.h)} on the ground</h2></div>
-      ${canLeave ? '<span class="chip good">Enough time to leave the airport</span>' : `<span class="chip plain">Stay airside (needs ${g.minH}h+ to go into town)</span>`}
+      <div class="tags">${night}${canLeave ? '<span class="chip good">Enough time to leave the airport</span>' : `<span class="chip plain">Stay airside (needs ${g.minH}h+ to go into town)</span>`}</div>
     </div>
+    ${moves}
+    ${s.night ? `<p class="note" style="margin:0">You're on the ground overnight, so you'll need a bed: a transit hotel airside, or a hotel in ${esc(g.city)} if you can enter without a visa.</p>` : ""}
     <div>
       <div class="timeline" aria-hidden="true"><span class="seg" style="width:${pct(before)}"></span><span class="gap" style="width:${pct(s.h)};margin:0 3px"></span><span class="seg" style="width:${pct(after)}"></span></div>
       <div class="note" style="margin-top:4px">Flying ${hrs(flying)} · layover in ${s.c} ${hrs(s.h)} · ${g.airport} to the city: ${g.toCity}</div>
@@ -314,6 +396,6 @@ $("#stopFilter").addEventListener("change", e => { state.stopOnly = e.target.che
   }
   state.routes.forEach(finish);
   const saved = store.get("route");
-  state.route = state.routes.some(r => r.id === saved) ? saved : state.routes[0].id;
+  state.route = state.routes.some(r => r.id === saved) ? saved : (state.routes.find(r => r.now != null) || state.routes[0]).id;
   renderAll();
 })();

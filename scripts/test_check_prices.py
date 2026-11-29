@@ -71,12 +71,40 @@ class RealResponseTests(unittest.TestCase):
         self.assertEqual(codes["TR 41"], "TR")   # Scoot, low-cost
         self.assertEqual(codes["NH 890"], "NH")  # ANA ticket, but flown by Air Japan (see plane_and_crew_by)
 
-    def test_layover_overnight_flag_is_missing_in_real_data(self):
-        # The Scoot option sits in Singapore for 22h 55m overnight, yet the layover has no "overnight" key.
-        # Stage 2 should work overnight stops out from the flight times instead.
-        scoot = self.snap["options"][0]
+    def opt(self, first_flight):
+        return next(o for o in self.snap["options"] if o["flight_numbers"][0] == first_flight)
+
+    def test_overnight_worked_out_from_flight_times(self):
+        # The Scoot option sits in Singapore for 22h 55m overnight, but SerpApi's layover has no "overnight" key.
+        scoot = self.opt("TR 41")
         self.assertEqual(scoot["layovers"][0]["minutes"], 1375)
-        self.assertFalse(scoot["layovers"][0]["overnight"])
+        self.assertTrue(scoot["layovers"][0]["overnight"])
+        self.assertFalse(self.opt("KE 404")["layovers"][0]["overnight"])  # 2h 30m in Seoul, same day
+
+    def test_airport_change(self):
+        # China Eastern lands at Shanghai Pudong and leaves from Hongqiao.
+        mu = self.opt("MU 736")["layovers"][0]
+        self.assertEqual(mu["airport_change"], {"from": "PVG", "to": "SHA", "to_name": mu["airport_change"]["to_name"]})
+        self.assertIsNone(self.opt("TR 41")["layovers"][0]["airport_change"])
+
+    def test_codeshare_operator(self):
+        nh = self.opt("NH 890")["segments"][0]
+        self.assertEqual((nh["code"], nh["operated_by"]), ("NH", "Air Japan"))
+        self.assertIsNone(self.opt("TR 41")["segments"][0]["operated_by"])
+
+
+class OvernightTests(unittest.TestCase):
+    def test_short_layover_across_midnight_is_not_a_night_stop(self):
+        self.assertFalse(cp.is_overnight({"duration": 90}, "2027-02-12 23:30", "2027-02-13 01:00"))
+
+    def test_long_layover_across_midnight(self):
+        self.assertTrue(cp.is_overnight({"duration": 420}, "2027-02-12 23:00", "2027-02-13 06:00"))
+
+    def test_long_daytime_layover(self):
+        self.assertFalse(cp.is_overnight({"duration": 600}, "2027-02-12 08:00", "2027-02-12 18:00"))
+
+    def test_serpapi_flag_wins(self):
+        self.assertTrue(cp.is_overnight({"duration": 200, "overnight": True}, None, None))
 
 
 class HistoryTests(unittest.TestCase):

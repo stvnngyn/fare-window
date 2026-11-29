@@ -115,6 +115,50 @@ def airline_code(flight_number: str) -> str:
     return (flight_number or "").split(" ")[0].strip().upper()
 
 
+OVERNIGHT_MIN_MINUTES = 6 * 60   # a layover that crosses midnight and lasts this long counts as a night stop
+
+
+def is_overnight(layover: dict, arrived: str | None, departs: str | None) -> bool:
+    """SerpApi's layover "overnight" flag is often missing (a real 23h Singapore stop had none),
+    so also call it overnight when the layover crosses midnight and is long enough to sleep.
+    Both times are local to the layover airport, e.g. "2027-02-12 18:40"."""
+    if layover.get("overnight"):
+        return True
+    if not arrived or not departs:
+        return False
+    return arrived[:10] != departs[:10] and int(layover.get("duration", 0)) >= OVERNIGHT_MIN_MINUTES
+
+
+def parse_layovers(opt: dict, flights: list) -> list:
+    out = []
+    for i, l in enumerate(opt.get("layovers") or []):
+        before = flights[i] if i < len(flights) else {}
+        after = flights[i + 1] if i + 1 < len(flights) else {}
+        arr_ap, dep_ap = before.get("arrival_airport", {}), after.get("departure_airport", {})
+        change = None
+        if arr_ap.get("id") and dep_ap.get("id") and arr_ap["id"] != dep_ap["id"]:
+            change = {"from": arr_ap["id"], "to": dep_ap["id"], "to_name": dep_ap.get("name", "")}
+        out.append({
+            "id": l.get("id", ""), "name": l.get("name", ""), "minutes": int(l.get("duration", 0)),
+            "overnight": is_overnight(l, arr_ap.get("time"), dep_ap.get("time")),
+            "airport_change": change,
+        })
+    return out
+
+
+def parse_segments(flights: list) -> list:
+    """One entry per flight. operated_by is set when another airline flies the plane (a codeshare)."""
+    return [{
+        "airline": f.get("airline", ""),
+        "code": airline_code(f.get("flight_number", "")),
+        "flight_number": f.get("flight_number", ""),
+        "from": f.get("departure_airport", {}).get("id", ""),
+        "to": f.get("arrival_airport", {}).get("id", ""),
+        "minutes": int(f.get("duration", 0) or 0),
+        "operated_by": f.get("plane_and_crew_by") or None,
+    } for f in flights]
+
+
 def parse_response(body: dict) -> dict:
     """Turn a SerpApi Google Flights response into the snapshot the site reads."""
     options, seen = [], set()
@@ -134,11 +178,8 @@ def parse_response(body: dict) -> dict:
                 "airline_code": airline_code(numbers[0]),
                 "airlines": sorted({f.get("airline", "") for f in flights}),
                 "flight_numbers": numbers,
-                "layovers": [
-                    {"id": l.get("id", ""), "name": l.get("name", ""), "minutes": int(l.get("duration", 0)),
-                     "overnight": bool(l.get("overnight", False))}
-                    for l in (opt.get("layovers") or [])
-                ],
+                "segments": parse_segments(flights),
+                "layovers": parse_layovers(opt, flights),
                 "total_minutes": int(opt.get("total_duration") or sum(f.get("duration", 0) for f in flights)),
                 "departs": flights[0].get("departure_airport", {}).get("time"),
                 "arrives": flights[-1].get("arrival_airport", {}).get("time"),
@@ -293,6 +334,7 @@ def main(argv=None) -> int:
             print(f"{rid}: FAILED {exc}", file=sys.stderr)
             prev = latest["routes"].get(rid, {})
             prev["error"] = str(exc)
+            prev["failed_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             latest["routes"][rid] = prev
             continue
 

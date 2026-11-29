@@ -67,6 +67,12 @@ Work through these in order. Finish and check each one with Steven before starti
 - Stopover programmes: verify each one in `STOPS[*].programme` is still running and link to the official page.
 - Ratings: pick one real source, or switch to Steven's own notes. Don't invent scores.
 - Add guides for any layover airport that shows up in live results without one (the page says "No guide for XXX yet").
+- Layover practicalities, per airport (Steven's main decision aid; the guides are a personal comparison tool, not a product):
+  - Why transit here: stopover programme, free transit tour, visa-free entry for Steven's passport.
+  - Time tiers: stay airside / quick trip into town / overnight, with the hours each needs (exit, travel, security back in).
+  - Requirements: transit visa or eTA, whether bags are checked through, re-screening, terminal changes and how long they take.
+  - Per itinerary, from the data: flag airport changes (the real HND fixture has a MU option arriving PVG and leaving SHA), and short connections.
+  - Visa rules change: cite the official source and date-check each entry.
 
 ### Stage 4: nice to have (ask before starting)
 - Flexible dates: SerpApi's Google Flights calendar API to find the cheapest departure within ±3 days. Check quota first.

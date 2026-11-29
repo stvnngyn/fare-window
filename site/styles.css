@@ -136,3 +136,44 @@ footer{margin-top:28px;color:var(--muted);font-size:13px;max-width:70ch}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 .sample.live{color:var(--good);background:var(--good-soft)}
 a.btn{text-decoration:none;display:inline-block;color:var(--ink)}
+
+/* Check status and per-route errors */
+.route .chips{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.route .checked{grid-column:1/-1;font-size:12px;color:var(--muted);margin-top:4px}
+.route.failed .price{color:var(--muted)}
+.status{margin-top:14px;padding:10px 12px;border-radius:8px;font-size:14px;border:1px solid var(--line);background:var(--sunk)}
+.status strong{font-weight:600}
+.status.ok{color:var(--muted);font-size:13px;padding:6px 10px}
+.status.warn{background:var(--warn-soft);border-color:transparent}
+.status.bad{background:var(--bad-soft);border-color:transparent}
+.status .raw{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+.stop-head .tags{display:flex;flex-wrap:wrap;gap:6px}
+.stop .status{margin-top:0}
+
+/* Phones: compact two-column watchlist, tighter panels, bigger tap targets */
+@media (max-width:560px){
+  .wrap{padding-top:14px}
+  header.top{margin-bottom:12px}
+  .brand h1{font-size:24px}
+  .brand p{font-size:13px}
+  .layout{gap:14px}
+  .rail .list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .route{padding:10px 11px;grid-template-columns:minmax(0,1fr)}
+  .route .codes{font-size:14px}
+  .route .city{font-size:12px;line-height:1.35}
+  .route .price,.route .meta{text-align:left;justify-content:flex-start}
+  .route .chips .chip{font-size:11px;padding:1px 7px}
+  .route svg{display:none}
+  .detail{gap:14px}
+  .panel{padding:16px 14px;border-radius:10px}
+  .ticket .iata{font-size:32px}
+  .ticket .now .big{font-size:30px}
+  .sec-head h2,.stop-head h2{font-size:19px}
+  .controls{width:100%}
+  .controls select{flex:1;min-height:40px}
+  .itin{padding:12px;gap:8px 12px}
+  .itin .c3{display:flex;flex-wrap:wrap;gap:2px 12px}
+  .alert-row .btn{min-height:40px;display:inline-flex;align-items:center}
+  .bar{grid-template-columns:80px minmax(0,1fr) 30px}
+}
+.panel:empty{display:none}
