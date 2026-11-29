@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fare Window</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Fare Window</h1>
+      <p>Sydney departures · return economy · 1 adult · prices in AUD</p>
+    </div>
+    <div class="sample" id="modeBanner" role="note">Loading fares…</div>
+  </header>
+
+  <div class="layout">
+    <aside class="rail">
+      <div class="head"><span class="label">Watchlist</span><span class="label" id="updated"></span></div>
+      <div class="list" id="routes"></div>
+    </aside>
+
+    <main class="detail">
+      <section class="panel" id="overview"></section>
+      <section class="panel">
+        <div class="sec-head">
+          <h2>Flight options</h2>
+          <div class="controls">
+            <label class="toggle"><input type="checkbox" id="stopFilter"> Stopover-friendly only</label>
+            <select id="sort" aria-label="Sort flight options">
+              <option value="price">Cheapest</option>
+              <option value="dur">Fastest</option>
+              <option value="value">Best value</option>
+            </select>
+          </div>
+        </div>
+        <div class="itins" id="itins"></div>
+      </section>
+      <section class="panel insights" id="insights"></section>
+      <section class="panel stop" id="stopover"></section>
+    </main>
+  </div>
+
+  <footer>Live fares come from Google Flights via SerpApi, checked once a day. Points estimates, airline ratings and stopover guides are editorial content in content.js and may be out of date: check the airline and government sites before booking.</footer>
+</div>
+<script src="content.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

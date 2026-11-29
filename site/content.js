@@ -1,0 +1,98 @@
+// Editorial content for Fare Window: airline ratings, points programmes and stopover guides.
+// Ratings are placeholders until a real source is chosen (see CLAUDE.md, stage 3).
+// ---------- Reference data ----------
+window.FW_CONTENT = {};
+FW_CONTENT.AIRLINES = {
+  QF:{n:"Qantas", al:"oneworld", r:{overall:7.9, seat:7.4, food:8.0, service:8.1, ontime:7.2}, q:"Consistent product and a strong lounge network out of Sydney. Economy seat pitch is average on the 787 and A380."},
+  JL:{n:"Japan Airlines", al:"oneworld", r:{overall:8.7, seat:8.9, food:8.5, service:9.0, ontime:8.8}, q:"Roomy economy on the 787 and very punctual. Japanese meal option is the one to pick."},
+  NH:{n:"ANA", al:"Star Alliance", r:{overall:8.6, seat:8.4, food:8.4, service:9.0, ontime:8.7}, q:"Polished service and spotless cabins. Haneda arrival makes the city transfer quick."},
+  TR:{n:"Scoot", al:"Low-cost", r:{overall:6.1, seat:5.4, food:4.8, service:6.6, ontime:6.9}, q:"Cheapest way north if you pack light. Bags, meals and seats are all extra, so compare the final price."},
+  CX:{n:"Cathay Pacific", al:"oneworld", r:{overall:8.1, seat:7.9, food:7.8, service:8.2, ontime:7.9}, q:"Good economy seat on the A350 and a well-run Hong Kong hub. Lounges at HKG are a highlight."},
+  SQ:{n:"Singapore Airlines", al:"Star Alliance", r:{overall:8.8, seat:8.3, food:8.6, service:9.1, ontime:8.5}, q:"Benchmark service in every cabin. Pre-order Book the Cook is only in premium cabins."},
+  QR:{n:"Qatar Airways", al:"oneworld", r:{overall:8.5, seat:8.2, food:8.3, service:8.6, ontime:8.1}, q:"Reliable long-haul product with Qsuite in business. Doha connection is short and calm."},
+  EK:{n:"Emirates", al:"Unaligned", r:{overall:8.2, seat:7.8, food:8.0, service:8.1, ontime:7.8}, q:"Huge entertainment library and A380s on most Sydney flights. DXB transfers can be long walks."},
+  MH:{n:"Malaysia Airlines", al:"oneworld", r:{overall:7.2, seat:7.0, food:7.3, service:7.6, ontime:7.0}, q:"Often the cheapest oneworld fare to Europe. Older cabins on some aircraft, but friendly crew."},
+  EY:{n:"Etihad", al:"Unaligned", r:{overall:8.0, seat:7.9, food:7.7, service:8.0, ontime:7.9}, q:"Comfortable 787 economy. The newer Abu Dhabi terminal has made connections much easier."},
+  TK:{n:"Turkish Airlines", al:"Star Alliance", r:{overall:7.8, seat:7.3, food:8.6, service:7.6, ontime:7.0}, q:"The food is the reason to fly them. Long trip from Sydney with two stops."},
+  UA:{n:"United", al:"Star Alliance", r:{overall:7.0, seat:6.8, food:6.2, service:6.9, ontime:7.6}, q:"Solid Polaris business; economy is basic. Good onward connections across the US."},
+  DL:{n:"Delta", al:"SkyTeam", r:{overall:7.6, seat:7.4, food:7.0, service:7.8, ontime:8.2}, q:"Strong on-time record and free messaging wifi. A350 economy is comfortable for the long sector."},
+  NZ:{n:"Air New Zealand", al:"Star Alliance", r:{overall:8.1, seat:8.0, food:7.8, service:8.6, ontime:7.6}, q:"Skycouch is great for couples. Auckland transfer is easy and usually quick."}
+};
+
+// rate = rough share of flown miles earned on a discount economy fare
+FW_CONTENT.PROGRAMMES = {
+  qff:{n:"Qantas Frequent Flyer", rate:.45, sc:true},
+  vel:{n:"Velocity", rate:.40, sc:true},
+  kf:{n:"KrisFlyer", rate:.30},
+  am:{n:"Asia Miles", rate:.30},
+  pc:{n:"Privilege Club (Avios)", rate:.35},
+  sky:{n:"Emirates Skywards", rate:.35},
+  en:{n:"Enrich", rate:.30},
+  eg:{n:"Etihad Guest", rate:.35},
+  ms:{n:"Miles&Smiles", rate:.40},
+  mp:{n:"MileagePlus", rate:.30, note:"revenue based for members"},
+  dl:{n:"SkyMiles", rate:.30, note:"revenue based for members"},
+  jmb:{n:"JAL Mileage Bank", rate:.50},
+  amc:{n:"ANA Mileage Club", rate:.50},
+  ap:{n:"Airpoints", rate:.20, note:"dollar based"}
+};
+FW_CONTENT.EARN = { QF:["qff"], JL:["qff","jmb"], NH:["amc","kf"], TR:["kf"], CX:["am","qff"], SQ:["kf","vel"], QR:["pc","qff","vel"], EK:["sky","qff"], MH:["en","qff"], EY:["eg"], TK:["ms","kf"], UA:["mp","vel","ap"], DL:["dl","vel"], NZ:["ap","kf"] };
+
+FW_CONTENT.STOPS = {
+  SIN:{city:"Singapore", airport:"Changi", minH:5, toCity:"MRT or taxi, 25–30 min", programme:"Singapore Airlines Stopover Holiday: hotel and attraction bundles when you fly SQ or Scoot.",
+    air:[["Jewel Rain Vortex","free, landside, hourly light shows at night"],["Butterfly Garden, T3","airside, free"],["Hawker-style food courts in T3 and Jewel","laksa, chicken rice"]],
+    food:[["Maxwell Food Centre","Hainanese chicken rice"],["Lau Pa Sat","satay street after 7pm"],["Tekka Centre, Little India","biryani, roti prata"]],
+    see:[["Gardens by the Bay","Supertree show at 7:45 and 8:45pm"],["Marina Bay waterfront walk","free, best at dusk"],["Kampong Glam","street art, Haji Lane"]],
+    plan:["Day 1 · Land, drop bags, Jewel then Gardens by the Bay at dusk","Day 1 · Dinner at Lau Pa Sat satay street","Day 2 · Morning hawker breakfast at Maxwell, Chinatown and Kampong Glam","Day 2 · Pool time, evening flight onward"]},
+  DOH:{city:"Doha", airport:"Hamad", minH:6, toCity:"Metro Red Line, about 20 min", programme:"Qatar Airways stopover packages via Discover Qatar, often with low hotel rates.",
+    air:[["The Orchard","indoor tropical garden, airside"],["Lamp Bear sculpture","the airport's landmark"],["Quiet rooms and sleeping pods","good for long waits"]],
+    food:[["Souq Waqif","mixed grills and karak tea"],["Al Mourjan, Corniche","Lebanese seafood"],["Katara Cultural Village","shawarma and sweets"]],
+    see:[["Museum of Islamic Art","free entry, bay views"],["Souq Waqif at night","falcon souq nearby"],["National Museum of Qatar","desert-rose building"]],
+    plan:["Day 1 · Museum of Islamic Art, then Corniche walk at sunset","Day 1 · Dinner and shisha at Souq Waqif","Day 2 · Half-day desert and dune tour (book ahead)","Day 2 · National Museum, late flight onward"]},
+  DXB:{city:"Dubai", airport:"Dubai International", minH:6, toCity:"Metro Red Line, about 30 min", programme:"Emirates Dubai Connect: free hotel for some long connections, depending on fare and wait time.",
+    air:[["Zen gardens, Concourse B","quiet spot between gates"],["Sleep 'n Fly pods","bookable by the hour"],["Food court, Concourse B","plenty of options 24/7"]],
+    food:[["Al Ustad Special Kebab","Iranian kebabs since 1978"],["Ravi Restaurant, Satwa","cheap Pakistani curries"],["Arabian Tea House, Al Fahidi","breakfast in a courtyard"]],
+    see:[["Abra ride across Dubai Creek","a few dirhams"],["Al Fahidi historic district","wind towers, museums"],["Burj Khalifa and fountains","fountain show every 30 min"]],
+    plan:["Day 1 · Old Dubai: Al Fahidi, abra across the Creek, spice souq","Day 1 · Kebabs at Al Ustad","Day 2 · Morning beach at Kite Beach, Burj Khalifa fountains at night","Day 2 · Late departure"]},
+  HKG:{city:"Hong Kong", airport:"Hong Kong International", minH:6, toCity:"Airport Express to Central, 24 min", programme:"Cathay Pacific often sells free or low-cost stopovers on multi-city tickets.",
+    air:[["Aviation Discovery Centre","SkyPlaza, plane spotting deck"],["Cantonese noodle and congee spots","T1 departures"],["Cathay lounges","if you have status"]],
+    food:[["Tim Ho Wan","Michelin-starred dim sum, cheap"],["Mak's Noodle, Central","wonton noodles"],["Temple Street Night Market","claypot rice"]],
+    see:[["Star Ferry across the harbour","under $1, best view in town"],["Victoria Peak","go early to skip queues"],["Dragon's Back hike","2–3 hours, easy"]],
+    plan:["Day 1 · Airport Express to Central, Star Ferry, Tsim Sha Tsui promenade","Day 1 · Temple Street Night Market dinner","Day 2 · Dragon's Back hike, Shek O beach","Day 2 · Dim sum lunch, afternoon flight onward"]},
+  AUH:{city:"Abu Dhabi", airport:"Zayed International", minH:6, toCity:"Taxi, about 25 min", programme:"Etihad has run free-hotel stopover offers; check what is live when you book.",
+    air:[["Terminal A food hall","wide choice, natural light"],["Prayer and quiet rooms","airside"],["Duty free","one of the region's largest"]],
+    food:[["Al Dhafra, Mina Zayed","Emirati dishes on the water"],["Abu Dhabi fish market","pick and they cook it"],["Café 302","Emirati breakfast"]],
+    see:[["Sheikh Zayed Grand Mosque","free, dress code applies"],["Louvre Abu Dhabi","dome of light"],["Corniche beach","easy evening walk"]],
+    plan:["Day 1 · Grand Mosque at golden hour","Day 1 · Seafood at the fish market","Day 2 · Louvre Abu Dhabi, Corniche swim","Day 2 · Evening flight onward"]},
+  KUL:{city:"Kuala Lumpur", airport:"KLIA", minH:6, toCity:"KLIA Ekspres, 28 min", programme:"Malaysia Airlines lets you add a free stopover on many international fares.",
+    air:[["Jungle boardwalk, KLIA satellite","real rainforest airside"],["Nasi lemak stalls","landside, cheap"],["Capsule transit hotel","airside"]],
+    food:[["Jalan Alor","hawker street, go after dark"],["Village Park, Damansara","famous nasi lemak"],["Lot 10 Hutong","heritage hawker stalls"]],
+    see:[["Petronas Towers and KLCC park","free light show at night"],["Batu Caves","272 rainbow steps"],["Merdeka Square","colonial architecture"]],
+    plan:["Day 1 · Petronas Towers, KLCC park","Day 1 · Jalan Alor street food","Day 2 · Early Batu Caves before the heat","Day 2 · Lunch at Lot 10 Hutong, fly onward"]},
+  HND:{city:"Tokyo", airport:"Haneda", minH:5, toCity:"Keikyu line or monorail, 15–25 min", programme:"JAL and ANA often price a Tokyo stopover at little or no extra cost on multi-city fares.",
+    air:[["Edo Market Place, T3","Edo-style street of shops and food"],["Observation deck","free, runway views"],["Ramen and sushi counters","T3 and T1"]],
+    food:[["Tsukiji Outer Market","breakfast sushi, tamagoyaki"],["Omoide Yokocho, Shinjuku","yakitori alleys"],["Afuri, Ebisu","yuzu shio ramen"]],
+    see:[["Senso-ji, Asakusa","go at 7am for no crowds"],["Shibuya Crossing and Sky","sunset view"],["Yanaka old town","quiet backstreets"]],
+    plan:["Day 1 · Keikyu to Asakusa, Senso-ji and Sumida river walk","Day 1 · Yakitori at Omoide Yokocho","Day 2 · Tsukiji breakfast, Yanaka, Shibuya Sky at sunset","Day 2 · Late flight from Haneda, 25 min away"]},
+  LAX:{city:"Los Angeles", airport:"LAX", minH:7, toCity:"Rideshare, 30–60 min depending on traffic", programme:"No airline stopover programme. A stopover on a multi-city ticket is usually cheap.",
+    air:[["In-N-Out, Sepulveda Blvd","burgers under the landing path"],["Tom Bradley terminal food hall","airside"],["Clutch Coffee","Terminal 7"]],
+    food:[["Grand Central Market","DTLA food hall"],["Leo's Tacos","al pastor from a truck"],["Howlin' Ray's","Nashville hot chicken"]],
+    see:[["Santa Monica and Venice","beach walk and bike path"],["Griffith Observatory","free, city views"],["The Getty","free entry, gardens"]],
+    plan:["Day 1 · Venice to Santa Monica on the beach path","Day 1 · Tacos at Leo's","Day 2 · Griffith Observatory hike in the morning","Day 2 · Grand Central Market lunch, evening flight"]},
+  AKL:{city:"Auckland", airport:"Auckland", minH:6, toCity:"SkyDrive bus or taxi, 40 min", programme:"Air New Zealand stopovers are possible on multi-city tickets; often low cost.",
+    air:[["Pier B food options","plenty of local coffee"],["Kiwiana shops","last-minute gifts"],["Plane spotting","from the international food court"]],
+    food:[["Ponsonby Central","small-plates hub"],["Federal Delicatessen","Jewish deli classics"],["Wynyard Quarter","fish and chips by the water"]],
+    see:[["Waiheke Island ferry","wineries, 40 min"],["Mount Eden","volcano crater, free"],["Viaduct Harbour","easy walk from CBD"]],
+    plan:["Day 1 · Mount Eden at sunset","Day 1 · Ponsonby Central dinner","Day 2 · Ferry to Waiheke, winery lunch","Day 2 · Back by 4pm for an evening flight"]},
+  IST:{city:"Istanbul", airport:"Istanbul Airport", minH:6, toCity:"Metro M11 then tram, about 60–75 min", programme:"Turkish Airlines Touristanbul: free city tours for eligible connections of 6–24 hours.",
+    air:[["Museum Istanbul Airport","small free gallery"],["Simit and Turkish tea stands","everywhere airside"],["YOTELAIR","cabins by the hour"]],
+    food:[["Karaköy Lokantası","Turkish home cooking"],["Balık ekmek at Eminönü","fish sandwiches by the boats"],["Çiya Sofrası, Kadıköy","Anatolian dishes"]],
+    see:[["Hagia Sophia and Blue Mosque","Sultanahmet"],["Bosphorus ferry","cheap public ferry, great views"],["Grand Bazaar","closed Sundays"]],
+    plan:["Day 1 · Sultanahmet: Hagia Sophia, Blue Mosque, Basilica Cistern","Day 1 · Fish sandwich at Eminönü","Day 2 · Ferry to Kadıköy, lunch at Çiya","Day 2 · Grand Bazaar, evening flight"]},
+  DFW:{city:"Dallas", airport:"Dallas Fort Worth", minH:7, toCity:"DART Orange Line, about 50 min", programme:"No airline stopover programme. Worth it mainly for Texas barbecue.",
+    air:[["Skylink train","free between terminals"],["Pappasito's, Terminal A","Tex-Mex"],["Centurion and Admirals lounges","if eligible"]],
+    food:[["Pecan Lodge, Deep Ellum","brisket, go early"],["Velvet Taco","inventive tacos"],["Bishop Arts District","casual spots"]],
+    see:[["Sixth Floor Museum","JFK history"],["Deep Ellum murals","live music at night"],["Klyde Warren Park","food trucks"]],
+    plan:["Day 1 · Sixth Floor Museum, Klyde Warren Park","Day 1 · Live music in Deep Ellum","Day 2 · Brisket lunch at Pecan Lodge","Day 2 · Afternoon flight onward"]}
+};
+

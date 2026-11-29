@@ -1,0 +1,524 @@
+{
+ "_note": "Synthetic fixture shaped like a SerpApi google_flights response (SYD-HND round trip). Not real fares. Replace with a real saved response in stage 1.",
+ "search_parameters": {
+  "engine": "google_flights",
+  "departure_id": "SYD",
+  "arrival_id": "HND",
+  "outbound_date": "2027-02-12",
+  "return_date": "2027-02-26",
+  "currency": "AUD",
+  "type": "1"
+ },
+ "best_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Sydney Kingsford Smith Airport",
+      "id": "SYD",
+      "time": "2027-02-12 20:35"
+     },
+     "arrival_airport": {
+      "name": "Haneda Airport",
+      "id": "HND",
+      "time": "2027-02-13 05:25"
+     },
+     "duration": 590,
+     "airplane": "Boeing 787",
+     "airline": "Japan Airlines",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "JL 52",
+     "legroom": "31 in",
+     "extensions": []
+    }
+   ],
+   "layovers": [],
+   "total_duration": 590,
+   "carbon_emissions": {},
+   "price": 1285,
+   "type": "Round trip",
+   "departure_token": "x"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Sydney Kingsford Smith Airport",
+      "id": "SYD",
+      "time": "2027-02-12 21:55"
+     },
+     "arrival_airport": {
+      "name": "Haneda Airport",
+      "id": "HND",
+      "time": "2027-02-13 06:50"
+     },
+     "duration": 595,
+     "airplane": "Boeing 787",
+     "airline": "ANA",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "NH 880",
+     "legroom": "31 in",
+     "extensions": []
+    }
+   ],
+   "layovers": [],
+   "total_duration": 595,
+   "carbon_emissions": {},
+   "price": 1340,
+   "type": "Round trip",
+   "departure_token": "x"
+  }
+ ],
+ "other_flights": [
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Sydney Kingsford Smith Airport",
+      "id": "SYD",
+      "time": "2027-02-12 11:00"
+     },
+     "arrival_airport": {
+      "name": "Singapore Changi Airport",
+      "id": "SIN",
+      "time": "2027-02-12 17:10"
+     },
+     "duration": 490,
+     "airplane": "Boeing 787",
+     "airline": "Scoot",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "TR 13",
+     "legroom": "31 in",
+     "extensions": []
+    },
+    {
+     "departure_airport": {
+      "name": "Singapore Changi Airport",
+      "id": "SIN",
+      "time": "2027-02-12 23:40"
+     },
+     "arrival_airport": {
+      "name": "Haneda Airport",
+      "id": "HND",
+      "time": "2027-02-13 07:20"
+     },
+     "duration": 400,
+     "airplane": "Boeing 787",
+     "airline": "Scoot",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "TR 808",
+     "legroom": "31 in",
+     "extensions": []
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 390,
+     "name": "Singapore Changi Airport",
+     "id": "SIN"
+    }
+   ],
+   "total_duration": 1070,
+   "carbon_emissions": {},
+   "price": 1190,
+   "type": "Round trip",
+   "departure_token": "x"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Sydney Kingsford Smith Airport",
+      "id": "SYD",
+      "time": "2027-02-12 08:20"
+     },
+     "arrival_airport": {
+      "name": "Hong Kong International Airport",
+      "id": "HKG",
+      "time": "2027-02-12 15:40"
+     },
+     "duration": 560,
+     "airplane": "Boeing 787",
+     "airline": "Cathay Pacific",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "CX 110",
+     "legroom": "31 in",
+     "extensions": []
+    },
+    {
+     "departure_airport": {
+      "name": "Hong Kong International Airport",
+      "id": "HKG",
+      "time": "2027-02-12 17:50"
+     },
+     "arrival_airport": {
+      "name": "Haneda Airport",
+      "id": "HND",
+      "time": "2027-02-12 22:40"
+     },
+     "duration": 270,
+     "airplane": "Boeing 787",
+     "airline": "Cathay Pacific",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "CX 542",
+     "legroom": "31 in",
+     "extensions": []
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 130,
+     "name": "Hong Kong International Airport",
+     "id": "HKG"
+    }
+   ],
+   "total_duration": 960,
+   "carbon_emissions": {},
+   "price": 1260,
+   "type": "Round trip",
+   "departure_token": "x"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Sydney Kingsford Smith Airport",
+      "id": "SYD",
+      "time": "2027-02-12 10:05"
+     },
+     "arrival_airport": {
+      "name": "Haneda Airport",
+      "id": "HND",
+      "time": "2027-02-12 18:45"
+     },
+     "duration": 580,
+     "airplane": "Boeing 787",
+     "airline": "Qantas",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "QF 25",
+     "legroom": "31 in",
+     "extensions": []
+    }
+   ],
+   "layovers": [],
+   "total_duration": 580,
+   "carbon_emissions": {},
+   "price": 1380,
+   "type": "Round trip",
+   "departure_token": "x"
+  },
+  {
+   "flights": [
+    {
+     "departure_airport": {
+      "name": "Sydney Kingsford Smith Airport",
+      "id": "SYD",
+      "time": "2027-02-12 15:55"
+     },
+     "arrival_airport": {
+      "name": "Singapore Changi Airport",
+      "id": "SIN",
+      "time": "2027-02-12 21:10"
+     },
+     "duration": 495,
+     "airplane": "Boeing 787",
+     "airline": "Singapore Airlines",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "SQ 222",
+     "legroom": "31 in",
+     "extensions": []
+    },
+    {
+     "departure_airport": {
+      "name": "Singapore Changi Airport",
+      "id": "SIN",
+      "time": "2027-02-13 01:05"
+     },
+     "arrival_airport": {
+      "name": "Haneda Airport",
+      "id": "HND",
+      "time": "2027-02-13 09:05"
+     },
+     "duration": 420,
+     "airplane": "Boeing 787",
+     "airline": "Singapore Airlines",
+     "airline_logo": "",
+     "travel_class": "Economy",
+     "flight_number": "SQ 632",
+     "legroom": "31 in",
+     "extensions": []
+    }
+   ],
+   "layovers": [
+    {
+     "duration": 235,
+     "name": "Singapore Changi Airport",
+     "id": "SIN"
+    }
+   ],
+   "total_duration": 1150,
+   "carbon_emissions": {},
+   "price": 1310,
+   "type": "Round trip",
+   "departure_token": "x"
+  }
+ ],
+ "price_insights": {
+  "lowest_price": 1190,
+  "price_level": "typical",
+  "typical_price_range": [
+   1080,
+   1300
+  ],
+  "price_history": [
+   [
+    1789902400,
+    1205
+   ],
+   [
+    1789988800,
+    1180
+   ],
+   [
+    1790075200,
+    1180
+   ],
+   [
+    1790161600,
+    1165
+   ],
+   [
+    1790248000,
+    1145
+   ],
+   [
+    1790334400,
+    1145
+   ],
+   [
+    1790420800,
+    1175
+   ],
+   [
+    1790507200,
+    1200
+   ],
+   [
+    1790593600,
+    1215
+   ],
+   [
+    1790680000,
+    1200
+   ],
+   [
+    1790766400,
+    1205
+   ],
+   [
+    1790852800,
+    1195
+   ],
+   [
+    1790939200,
+    1175
+   ],
+   [
+    1791025600,
+    1155
+   ],
+   [
+    1791112000,
+    1145
+   ],
+   [
+    1791198400,
+    1180
+   ],
+   [
+    1791284800,
+    1205
+   ],
+   [
+    1791371200,
+    1225
+   ],
+   [
+    1791457600,
+    1240
+   ],
+   [
+    1791544000,
+    1220
+   ],
+   [
+    1791630400,
+    1210
+   ],
+   [
+    1791716800,
+    1220
+   ],
+   [
+    1791803200,
+    1230
+   ],
+   [
+    1791889600,
+    1250
+   ],
+   [
+    1791976000,
+    1270
+   ],
+   [
+    1792062400,
+    1240
+   ],
+   [
+    1792148800,
+    1245
+   ],
+   [
+    1792235200,
+    1255
+   ],
+   [
+    1792321600,
+    1250
+   ],
+   [
+    1792408000,
+    1230
+   ],
+   [
+    1792494400,
+    1225
+   ],
+   [
+    1792580800,
+    1200
+   ],
+   [
+    1792667200,
+    1230
+   ],
+   [
+    1792753600,
+    1250
+   ],
+   [
+    1792840000,
+    1250
+   ],
+   [
+    1792926400,
+    1235
+   ],
+   [
+    1793012800,
+    1260
+   ],
+   [
+    1793099200,
+    1260
+   ],
+   [
+    1793185600,
+    1275
+   ],
+   [
+    1793272000,
+    1290
+   ],
+   [
+    1793358400,
+    1285
+   ],
+   [
+    1793444800,
+    1275
+   ],
+   [
+    1793531200,
+    1275
+   ],
+   [
+    1793617600,
+    1265
+   ],
+   [
+    1793704000,
+    1240
+   ],
+   [
+    1793790400,
+    1225
+   ],
+   [
+    1793876800,
+    1245
+   ],
+   [
+    1793963200,
+    1215
+   ],
+   [
+    1794049600,
+    1190
+   ],
+   [
+    1794136000,
+    1200
+   ],
+   [
+    1794222400,
+    1190
+   ],
+   [
+    1794308800,
+    1195
+   ],
+   [
+    1794395200,
+    1195
+   ],
+   [
+    1794481600,
+    1185
+   ],
+   [
+    1794568000,
+    1220
+   ],
+   [
+    1794654400,
+    1200
+   ],
+   [
+    1794740800,
+    1200
+   ],
+   [
+    1794827200,
+    1185
+   ],
+   [
+    1794913600,
+    1195
+   ],
+   [
+    1795000000,
+    1185
+   ]
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "origin": "SYD",
+  "currency": "AUD",
+  "routes": [
+    { "id": "HND", "city": "Tokyo Haneda",     "outbound": "2027-02-12", "return": "2027-02-26", "target": 1100, "miles": 4860 },
+    { "id": "LHR", "city": "London Heathrow",  "outbound": "2027-05-03", "return": "2027-05-24", "target": 1700, "miles": 10570 },
+    { "id": "CDG", "city": "Paris CDG",        "outbound": "2027-06-09", "return": "2027-06-30", "target": 1750, "miles": 10540 },
+    { "id": "LAX", "city": "Los Angeles",      "outbound": "2027-04-14", "return": "2027-04-28", "target": 1250, "miles": 7490 },
+    { "id": "FCO", "city": "Rome Fiumicino",   "outbound": "2027-09-02", "return": "2027-09-23", "target": 1650, "miles": 10150 },
+    { "id": "JFK", "city": "New York JFK",     "outbound": "2027-10-18", "return": "2027-11-01", "target": 1800, "miles": 9950 }
+  ]
+}
