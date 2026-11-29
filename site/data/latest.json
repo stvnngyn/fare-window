@@ -19,12 +19,33 @@
             "TR 41",
             "TR 804"
           ],
+          "segments": [
+            {
+              "airline": "Scoot",
+              "code": "TR",
+              "flight_number": "TR 41",
+              "from": "SYD",
+              "to": "SIN",
+              "minutes": 495,
+              "operated_by": null
+            },
+            {
+              "airline": "Scoot",
+              "code": "TR",
+              "flight_number": "TR 804",
+              "from": "SIN",
+              "to": "HND",
+              "minutes": 385,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "SIN",
               "name": "Singapore Changi Airport",
               "minutes": 1375,
-              "overnight": false
+              "overnight": true,
+              "airport_change": null
             }
           ],
           "total_minutes": 2255,
@@ -42,12 +63,33 @@
             "KE 404",
             "KE 755"
           ],
+          "segments": [
+            {
+              "airline": "Korean Air",
+              "code": "KE",
+              "flight_number": "KE 404",
+              "from": "SYD",
+              "to": "ICN",
+              "minutes": 640,
+              "operated_by": null
+            },
+            {
+              "airline": "Korean Air",
+              "code": "KE",
+              "flight_number": "KE 755",
+              "from": "ICN",
+              "to": "HND",
+              "minutes": 115,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "ICN",
               "name": "Incheon International Airport",
               "minutes": 150,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 905,
@@ -65,12 +107,33 @@
             "KE 404",
             "KE 751"
           ],
+          "segments": [
+            {
+              "airline": "Korean Air",
+              "code": "KE",
+              "flight_number": "KE 404",
+              "from": "SYD",
+              "to": "ICN",
+              "minutes": 640,
+              "operated_by": null
+            },
+            {
+              "airline": "Korean Air",
+              "code": "KE",
+              "flight_number": "KE 751",
+              "from": "ICN",
+              "to": "HND",
+              "minutes": 130,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "ICN",
               "name": "Incheon International Airport",
               "minutes": 100,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 870,
@@ -88,12 +151,33 @@
             "PR 212",
             "PR 424"
           ],
+          "segments": [
+            {
+              "airline": "Philippine Airlines",
+              "code": "PR",
+              "flight_number": "PR 212",
+              "from": "SYD",
+              "to": "MNL",
+              "minutes": 495,
+              "operated_by": null
+            },
+            {
+              "airline": "Philippine Airlines",
+              "code": "PR",
+              "flight_number": "PR 424",
+              "from": "MNL",
+              "to": "HND",
+              "minutes": 245,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "MNL",
               "name": "Ninoy Aquino International Airport",
               "minutes": 145,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 885,
@@ -111,12 +195,37 @@
             "MU 736",
             "MU 537"
           ],
+          "segments": [
+            {
+              "airline": "China Eastern",
+              "code": "MU",
+              "flight_number": "MU 736",
+              "from": "SYD",
+              "to": "PVG",
+              "minutes": 630,
+              "operated_by": null
+            },
+            {
+              "airline": "China Eastern",
+              "code": "MU",
+              "flight_number": "MU 537",
+              "from": "SHA",
+              "to": "HND",
+              "minutes": 175,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "PVG",
               "name": "Shanghai Hongqiao International Airport",
               "minutes": 275,
-              "overnight": false
+              "overnight": false,
+              "airport_change": {
+                "from": "PVG",
+                "to": "SHA",
+                "to_name": "Shanghai Hongqiao International Airport"
+              }
             }
           ],
           "total_minutes": 1080,
@@ -134,12 +243,33 @@
             "SQ 222",
             "SQ 636"
           ],
+          "segments": [
+            {
+              "airline": "Singapore Airlines",
+              "code": "SQ",
+              "flight_number": "SQ 222",
+              "from": "SYD",
+              "to": "SIN",
+              "minutes": 490,
+              "operated_by": null
+            },
+            {
+              "airline": "Singapore Airlines",
+              "code": "SQ",
+              "flight_number": "SQ 636",
+              "from": "SIN",
+              "to": "HND",
+              "minutes": 385,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "SIN",
               "name": "Singapore Changi Airport",
               "minutes": 115,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 990,
@@ -157,12 +287,33 @@
             "SQ 212",
             "SQ 634"
           ],
+          "segments": [
+            {
+              "airline": "Singapore Airlines",
+              "code": "SQ",
+              "flight_number": "SQ 212",
+              "from": "SYD",
+              "to": "SIN",
+              "minutes": 480,
+              "operated_by": null
+            },
+            {
+              "airline": "Singapore Airlines",
+              "code": "SQ",
+              "flight_number": "SQ 634",
+              "from": "SIN",
+              "to": "HND",
+              "minutes": 395,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "SIN",
               "name": "Singapore Changi Airport",
               "minutes": 60,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 935,
@@ -179,13 +330,24 @@
           "flight_numbers": [
             "NH 890"
           ],
+          "segments": [
+            {
+              "airline": "ANA",
+              "code": "NH",
+              "flight_number": "NH 890",
+              "from": "SYD",
+              "to": "HND",
+              "minutes": 590,
+              "operated_by": "Air Japan"
+            }
+          ],
           "layovers": [],
           "total_minutes": 590,
           "departs": "2027-02-12 12:25",
           "arrives": "2027-02-12 20:15"
         }
       ],
-      "checked_at": "2026-11-29T06:56:32+00:00"
+      "checked_at": "2026-11-29T07:24:20+00:00"
     },
     "LHR": {
       "lowest": 1515,
@@ -206,12 +368,33 @@
             "CZ 302",
             "CZ 303"
           ],
+          "segments": [
+            {
+              "airline": "China Southern",
+              "code": "CZ",
+              "flight_number": "CZ 302",
+              "from": "SYD",
+              "to": "CAN",
+              "minutes": 585,
+              "operated_by": null
+            },
+            {
+              "airline": "China Southern",
+              "code": "CZ",
+              "flight_number": "CZ 303",
+              "from": "CAN",
+              "to": "LHR",
+              "minutes": 760,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "CAN",
               "name": "Guangzhou Baiyun International Airport",
               "minutes": 490,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1835,
@@ -229,12 +412,33 @@
             "EY 451",
             "EY 61"
           ],
+          "segments": [
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 451",
+              "from": "SYD",
+              "to": "AUH",
+              "minutes": 865,
+              "operated_by": null
+            },
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 61",
+              "from": "AUH",
+              "to": "LHR",
+              "minutes": 460,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "AUH",
               "name": "Zayed International Airport",
               "minutes": 135,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1460,
@@ -252,12 +456,33 @@
             "EY 455",
             "EY 63"
           ],
+          "segments": [
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 455",
+              "from": "SYD",
+              "to": "AUH",
+              "minutes": 865,
+              "operated_by": null
+            },
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 63",
+              "from": "AUH",
+              "to": "LHR",
+              "minutes": 455,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "AUH",
               "name": "Zayed International Airport",
               "minutes": 175,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1495,
@@ -276,12 +501,33 @@
             "VA 1",
             "QR 11"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 1",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 11",
+              "from": "DOH",
+              "to": "LHR",
+              "minutes": 435,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 90,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1415,
@@ -300,12 +546,33 @@
             "VA 1",
             "QR 105"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 1",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 105",
+              "from": "DOH",
+              "to": "LHR",
+              "minutes": 435,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 90,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1415,
@@ -324,12 +591,33 @@
             "VA 3",
             "QR 3"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 3",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 3",
+              "from": "DOH",
+              "to": "LHR",
+              "minutes": 435,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 135,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1460,
@@ -348,12 +636,33 @@
             "VA 1",
             "BA 126"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 1",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 126",
+              "from": "DOH",
+              "to": "LHR",
+              "minutes": 440,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 95,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1425,
@@ -371,12 +680,33 @@
             "QR 909",
             "QR 3"
           ],
+          "segments": [
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 909",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": null
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 3",
+              "from": "DOH",
+              "to": "LHR",
+              "minutes": 435,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 240,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1565,
@@ -384,7 +714,7 @@
           "arrives": "2027-05-04 13:15"
         }
       ],
-      "checked_at": "2026-11-29T06:56:38+00:00"
+      "checked_at": "2026-11-29T07:24:20+00:00"
     },
     "CDG": {
       "lowest": 1675,
@@ -406,12 +736,33 @@
             "VA 1",
             "QR 41"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 1",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 41",
+              "from": "DOH",
+              "to": "CDG",
+              "minutes": 410,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 120,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1420,
@@ -430,12 +781,33 @@
             "VA 3",
             "QR 39"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 3",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 39",
+              "from": "DOH",
+              "to": "CDG",
+              "minutes": 410,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 170,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1470,
@@ -453,12 +825,33 @@
             "QR 909",
             "QR 39"
           ],
+          "segments": [
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 909",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": null
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 39",
+              "from": "DOH",
+              "to": "CDG",
+              "minutes": 410,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 275,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1575,
@@ -477,18 +870,49 @@
             "TK 23",
             "TK 1825"
           ],
+          "segments": [
+            {
+              "airline": "Turkish Airlines",
+              "code": "TK",
+              "flight_number": "TK 23",
+              "from": "SYD",
+              "to": "SIN",
+              "minutes": 500,
+              "operated_by": null
+            },
+            {
+              "airline": "Turkish Airlines",
+              "code": "TK",
+              "flight_number": "TK 23",
+              "from": "SIN",
+              "to": "IST",
+              "minutes": 680,
+              "operated_by": null
+            },
+            {
+              "airline": "Turkish Airlines",
+              "code": "TK",
+              "flight_number": "TK 1825",
+              "from": "IST",
+              "to": "CDG",
+              "minutes": 225,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "SIN",
               "name": "Singapore Changi Airport",
               "minutes": 110,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             },
             {
               "id": "IST",
               "name": "Istanbul Airport",
               "minutes": 60,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1575,
@@ -506,12 +930,33 @@
             "CZ 8092",
             "CZ 347"
           ],
+          "segments": [
+            {
+              "airline": "China Southern",
+              "code": "CZ",
+              "flight_number": "CZ 8092",
+              "from": "SYD",
+              "to": "CAN",
+              "minutes": 590,
+              "operated_by": null
+            },
+            {
+              "airline": "China Southern",
+              "code": "CZ",
+              "flight_number": "CZ 347",
+              "from": "CAN",
+              "to": "CDG",
+              "minutes": 750,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "CAN",
               "name": "Guangzhou Baiyun International Airport",
               "minutes": 170,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1510,
@@ -529,12 +974,33 @@
             "QF 33",
             "QF 33"
           ],
+          "segments": [
+            {
+              "airline": "Qantas",
+              "code": "QF",
+              "flight_number": "QF 33",
+              "from": "SYD",
+              "to": "PER",
+              "minutes": 295,
+              "operated_by": null
+            },
+            {
+              "airline": "Qantas",
+              "code": "QF",
+              "flight_number": "QF 33",
+              "from": "PER",
+              "to": "CDG",
+              "minutes": 1030,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "PER",
               "name": "Perth Airport",
               "minutes": 155,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1480,
@@ -553,12 +1019,33 @@
             "QF 1",
             "AF 257"
           ],
+          "segments": [
+            {
+              "airline": "Qantas",
+              "code": "QF",
+              "flight_number": "QF 1",
+              "from": "SYD",
+              "to": "SIN",
+              "minutes": 500,
+              "operated_by": null
+            },
+            {
+              "airline": "Air France",
+              "code": "AF",
+              "flight_number": "AF 257",
+              "from": "SIN",
+              "to": "CDG",
+              "minutes": 815,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "SIN",
               "name": "Singapore Changi Airport",
               "minutes": 65,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1380,
@@ -576,12 +1063,33 @@
             "EK 417",
             "EK 73"
           ],
+          "segments": [
+            {
+              "airline": "Emirates",
+              "code": "EK",
+              "flight_number": "EK 417",
+              "from": "SYD",
+              "to": "DXB",
+              "minutes": 860,
+              "operated_by": null
+            },
+            {
+              "airline": "Emirates",
+              "code": "EK",
+              "flight_number": "EK 73",
+              "from": "DXB",
+              "to": "CDG",
+              "minutes": 435,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DXB",
               "name": "Dubai International Airport",
               "minutes": 230,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1525,
@@ -589,7 +1097,7 @@
           "arrives": "2027-06-10 13:35"
         }
       ],
-      "checked_at": "2026-11-29T06:56:41+00:00"
+      "checked_at": "2026-11-29T07:24:20+00:00"
     },
     "LAX": {
       "lowest": 1076,
@@ -610,12 +1118,33 @@
             "FJ 910",
             "FJ 810"
           ],
+          "segments": [
+            {
+              "airline": "Fiji Airways",
+              "code": "FJ",
+              "flight_number": "FJ 910",
+              "from": "SYD",
+              "to": "NAN",
+              "minutes": 240,
+              "operated_by": null
+            },
+            {
+              "airline": "Fiji Airways",
+              "code": "FJ",
+              "flight_number": "FJ 810",
+              "from": "NAN",
+              "to": "LAX",
+              "minutes": 625,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "NAN",
               "name": "Nadi International Airport",
               "minutes": 145,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1010,
@@ -631,6 +1160,17 @@
           ],
           "flight_numbers": [
             "UA 842"
+          ],
+          "segments": [
+            {
+              "airline": "United",
+              "code": "UA",
+              "flight_number": "UA 842",
+              "from": "SYD",
+              "to": "LAX",
+              "minutes": 820,
+              "operated_by": null
+            }
           ],
           "layovers": [],
           "total_minutes": 820,
@@ -648,12 +1188,33 @@
             "UA 870",
             "UA 1457"
           ],
+          "segments": [
+            {
+              "airline": "United",
+              "code": "UA",
+              "flight_number": "UA 870",
+              "from": "SYD",
+              "to": "SFO",
+              "minutes": 815,
+              "operated_by": null
+            },
+            {
+              "airline": "United",
+              "code": "UA",
+              "flight_number": "UA 1457",
+              "from": "SFO",
+              "to": "LAX",
+              "minutes": 108,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "SFO",
               "name": "San Francisco International Airport",
               "minutes": 120,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1043,
@@ -670,6 +1231,17 @@
           "flight_numbers": [
             "DL 40"
           ],
+          "segments": [
+            {
+              "airline": "Delta",
+              "code": "DL",
+              "flight_number": "DL 40",
+              "from": "SYD",
+              "to": "LAX",
+              "minutes": 830,
+              "operated_by": null
+            }
+          ],
           "layovers": [],
           "total_minutes": 830,
           "departs": "2027-04-14 09:15",
@@ -685,13 +1257,24 @@
           "flight_numbers": [
             "AA 72"
           ],
+          "segments": [
+            {
+              "airline": "American",
+              "code": "AA",
+              "flight_number": "AA 72",
+              "from": "SYD",
+              "to": "LAX",
+              "minutes": 830,
+              "operated_by": null
+            }
+          ],
           "layovers": [],
           "total_minutes": 830,
           "departs": "2027-04-14 09:10",
           "arrives": "2027-04-14 06:00"
         }
       ],
-      "checked_at": "2026-11-29T06:56:42+00:00"
+      "checked_at": "2026-11-29T07:24:20+00:00"
     },
     "FCO": {
       "lowest": 1432,
@@ -713,12 +1296,33 @@
             "VA 3",
             "QR 113"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 3",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 113",
+              "from": "DOH",
+              "to": "FCO",
+              "minutes": 360,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 610,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1860,
@@ -737,18 +1341,49 @@
             "TK 23",
             "TK 1865"
           ],
+          "segments": [
+            {
+              "airline": "Turkish Airlines",
+              "code": "TK",
+              "flight_number": "TK 23",
+              "from": "SYD",
+              "to": "SIN",
+              "minutes": 500,
+              "operated_by": null
+            },
+            {
+              "airline": "Turkish Airlines",
+              "code": "TK",
+              "flight_number": "TK 23",
+              "from": "SIN",
+              "to": "IST",
+              "minutes": 680,
+              "operated_by": null
+            },
+            {
+              "airline": "Turkish Airlines",
+              "code": "TK",
+              "flight_number": "TK 1865",
+              "from": "IST",
+              "to": "FCO",
+              "minutes": 160,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "SIN",
               "name": "Singapore Changi Airport",
               "minutes": 110,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             },
             {
               "id": "IST",
               "name": "Istanbul Airport",
               "minutes": 60,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1510,
@@ -767,12 +1402,33 @@
             "VA 3",
             "QR 131"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 3",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 131",
+              "from": "DOH",
+              "to": "FCO",
+              "minutes": 360,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 210,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1460,
@@ -791,12 +1447,33 @@
             "VA 1",
             "QR 115"
           ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 1",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 115",
+              "from": "DOH",
+              "to": "FCO",
+              "minutes": 360,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 165,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1415,
@@ -814,12 +1491,33 @@
             "QR 909",
             "QR 131"
           ],
+          "segments": [
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 909",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": null
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 131",
+              "from": "DOH",
+              "to": "FCO",
+              "minutes": 360,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "DOH",
               "name": "Hamad International Airport",
               "minutes": 220,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1470,
@@ -837,12 +1535,33 @@
             "EY 455",
             "EY 83"
           ],
+          "segments": [
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 455",
+              "from": "SYD",
+              "to": "AUH",
+              "minutes": 865,
+              "operated_by": null
+            },
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 83",
+              "from": "AUH",
+              "to": "FCO",
+              "minutes": 370,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "AUH",
               "name": "Zayed International Airport",
               "minutes": 535,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1770,
@@ -860,12 +1579,33 @@
             "EY 451",
             "EY 85"
           ],
+          "segments": [
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 451",
+              "from": "SYD",
+              "to": "AUH",
+              "minutes": 865,
+              "operated_by": null
+            },
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 85",
+              "from": "AUH",
+              "to": "FCO",
+              "minutes": 370,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "AUH",
               "name": "Zayed International Airport",
               "minutes": 130,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 1365,
@@ -885,18 +1625,49 @@
             "DE 2081",
             "DE 4200"
           ],
+          "segments": [
+            {
+              "airline": "Qantas",
+              "code": "QF",
+              "flight_number": "QF 11",
+              "from": "SYD",
+              "to": "LAX",
+              "minutes": 820,
+              "operated_by": null
+            },
+            {
+              "airline": "Condor",
+              "code": "DE",
+              "flight_number": "DE 2081",
+              "from": "LAX",
+              "to": "FRA",
+              "minutes": 670,
+              "operated_by": null
+            },
+            {
+              "airline": "Condor",
+              "code": "DE",
+              "flight_number": "DE 4200",
+              "from": "FRA",
+              "to": "FCO",
+              "minutes": 110,
+              "operated_by": null
+            }
+          ],
           "layovers": [
             {
               "id": "LAX",
               "name": "Los Angeles International Airport",
               "minutes": 585,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             },
             {
               "id": "FRA",
               "name": "Frankfurt Airport",
               "minutes": 465,
-              "overnight": false
+              "overnight": false,
+              "airport_change": null
             }
           ],
           "total_minutes": 2650,
@@ -904,12 +1675,13 @@
           "arrives": "2027-09-03 22:30"
         }
       ],
-      "checked_at": "2026-11-29T06:56:45+00:00"
+      "checked_at": "2026-11-29T07:24:20+00:00"
     },
     "JFK": {
-      "error": "Google Flights hasn't returned any results for this query."
+      "error": "Google Flights hasn't returned any results for this query.",
+      "failed_at": "2026-11-29T07:24:20+00:00"
     }
   },
   "source": "live",
-  "updated_at": "2026-11-29T06:57:02+00:00"
+  "updated_at": "2026-11-29T07:24:20+00:00"
 }
