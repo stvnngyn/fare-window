@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 20 * * *"   # 20:17 UTC = 7:17am Sydney in summer (6:17am in winter)
   workflow_dispatch:         # "Run workflow" button in the Actions tab
+    inputs:
+      publish_only:
+        description: "Only republish the site (no fare searches)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["site/**", "!site/data/**"]   # redeploy when the page changes
@@ -19,7 +24,7 @@ concurrency:
 
 jobs:
   check:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' && !inputs.publish_only
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
