@@ -1,7 +1,7 @@
 {
   "routes": {
     "HND": {
-      "lowest": 1141,
+      "lowest": 1213,
       "price_level": "typical",
       "typical_range": [
         820,
@@ -9,7 +9,7 @@
       ],
       "options": [
         {
-          "price": 1141,
+          "price": 1213,
           "airline": "Scoot",
           "airline_code": "TR",
           "airlines": [
@@ -53,7 +53,7 @@
           "arrives": "2027-02-14 01:00"
         },
         {
-          "price": 1366,
+          "price": 1437,
           "airline": "Korean Air",
           "airline_code": "KE",
           "airlines": [
@@ -97,7 +97,7 @@
           "arrives": "2027-02-12 23:25"
         },
         {
-          "price": 1457,
+          "price": 1537,
           "airline": "Korean Air",
           "airline_code": "KE",
           "airlines": [
@@ -141,117 +141,51 @@
           "arrives": "2027-02-12 22:50"
         },
         {
-          "price": 1557,
-          "airline": "Virgin Australia",
-          "airline_code": "VA",
+          "price": 1734,
+          "airline": "THAI",
+          "airline_code": "TG",
           "airlines": [
-            "EVA Air",
-            "Virgin Australia"
+            "THAI"
           ],
           "flight_numbers": [
-            "VA 989",
-            "BR 326",
-            "BR 190"
+            "TG 472",
+            "TG 682"
           ],
           "segments": [
             {
-              "airline": "Virgin Australia",
-              "code": "VA",
-              "flight_number": "VA 989",
+              "airline": "THAI",
+              "code": "TG",
+              "flight_number": "TG 472",
               "from": "SYD",
-              "to": "BNE",
-              "minutes": 90,
-              "operated_by": "Virgin Aust Intl for Virgin Aust"
-            },
-            {
-              "airline": "EVA Air",
-              "code": "BR",
-              "flight_number": "BR 326",
-              "from": "BNE",
-              "to": "TPE",
-              "minutes": 510,
+              "to": "BKK",
+              "minutes": 565,
               "operated_by": null
             },
             {
-              "airline": "EVA Air",
-              "code": "BR",
-              "flight_number": "BR 190",
-              "from": "TSA",
+              "airline": "THAI",
+              "code": "TG",
+              "flight_number": "TG 682",
+              "from": "BKK",
               "to": "HND",
-              "minutes": 170,
+              "minutes": 340,
               "operated_by": null
             }
           ],
           "layovers": [
             {
-              "id": "BNE",
-              "name": "Brisbane Airport",
-              "minutes": 1565,
-              "overnight": true,
-              "airport_change": null
-            },
-            {
-              "id": "TPE",
-              "name": "Taipei Songshan Airport",
-              "minutes": 685,
-              "overnight": false,
-              "airport_change": {
-                "from": "TPE",
-                "to": "TSA",
-                "to_name": "Taipei Songshan Airport"
-              }
-            }
-          ],
-          "total_minutes": 3020,
-          "departs": "2027-02-12 20:00",
-          "arrives": "2027-02-14 20:20"
-        },
-        {
-          "price": 1683,
-          "airline": "Philippine Airlines",
-          "airline_code": "PR",
-          "airlines": [
-            "Philippine Airlines"
-          ],
-          "flight_numbers": [
-            "PR 212",
-            "PR 424"
-          ],
-          "segments": [
-            {
-              "airline": "Philippine Airlines",
-              "code": "PR",
-              "flight_number": "PR 212",
-              "from": "SYD",
-              "to": "MNL",
-              "minutes": 495,
-              "operated_by": null
-            },
-            {
-              "airline": "Philippine Airlines",
-              "code": "PR",
-              "flight_number": "PR 424",
-              "from": "MNL",
-              "to": "HND",
-              "minutes": 245,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "MNL",
-              "name": "Ninoy Aquino International Airport",
+              "id": "BKK",
+              "name": "Suvarnabhumi Airport",
               "minutes": 145,
               "overnight": false,
               "airport_change": null
             }
           ],
-          "total_minutes": 885,
-          "departs": "2027-02-12 11:30",
-          "arrives": "2027-02-13 00:15"
+          "total_minutes": 1050,
+          "departs": "2027-02-12 15:25",
+          "arrives": "2027-02-13 06:55"
         },
         {
-          "price": 1773,
+          "price": 1749,
           "airline": "Singapore Airlines",
           "airline_code": "SQ",
           "airlines": [
@@ -295,7 +229,95 @@
           "arrives": "2027-02-12 21:40"
         },
         {
-          "price": 1833,
+          "price": 1753,
+          "airline": "Philippine Airlines",
+          "airline_code": "PR",
+          "airlines": [
+            "Philippine Airlines"
+          ],
+          "flight_numbers": [
+            "PR 212",
+            "PR 424"
+          ],
+          "segments": [
+            {
+              "airline": "Philippine Airlines",
+              "code": "PR",
+              "flight_number": "PR 212",
+              "from": "SYD",
+              "to": "MNL",
+              "minutes": 495,
+              "operated_by": null
+            },
+            {
+              "airline": "Philippine Airlines",
+              "code": "PR",
+              "flight_number": "PR 424",
+              "from": "MNL",
+              "to": "HND",
+              "minutes": 245,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "MNL",
+              "name": "Ninoy Aquino International Airport",
+              "minutes": 145,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 885,
+          "departs": "2027-02-12 11:30",
+          "arrives": "2027-02-13 00:15"
+        },
+        {
+          "price": 1819,
+          "airline": "Cathay Pacific",
+          "airline_code": "CX",
+          "airlines": [
+            "Cathay Pacific"
+          ],
+          "flight_numbers": [
+            "CX 110",
+            "CX 542"
+          ],
+          "segments": [
+            {
+              "airline": "Cathay Pacific",
+              "code": "CX",
+              "flight_number": "CX 110",
+              "from": "SYD",
+              "to": "HKG",
+              "minutes": 555,
+              "operated_by": null
+            },
+            {
+              "airline": "Cathay Pacific",
+              "code": "CX",
+              "flight_number": "CX 542",
+              "from": "HKG",
+              "to": "HND",
+              "minutes": 225,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "HKG",
+              "name": "Hong Kong International Airport",
+              "minutes": 90,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 870,
+          "departs": "2027-02-12 08:45",
+          "arrives": "2027-02-12 21:15"
+        },
+        {
+          "price": 1831,
           "airline": "Singapore Airlines",
           "airline_code": "SQ",
           "airlines": [
@@ -337,38 +359,12 @@
           "total_minutes": 990,
           "departs": "2027-02-12 15:50",
           "arrives": "2027-02-13 06:20"
-        },
-        {
-          "price": 2176,
-          "airline": "ANA",
-          "airline_code": "NH",
-          "airlines": [
-            "ANA"
-          ],
-          "flight_numbers": [
-            "NH 890"
-          ],
-          "segments": [
-            {
-              "airline": "ANA",
-              "code": "NH",
-              "flight_number": "NH 890",
-              "from": "SYD",
-              "to": "HND",
-              "minutes": 590,
-              "operated_by": "Air Japan"
-            }
-          ],
-          "layovers": [],
-          "total_minutes": 590,
-          "departs": "2027-02-12 12:25",
-          "arrives": "2027-02-12 20:15"
         }
       ],
-      "checked_at": "2026-11-30T01:55:55+00:00"
+      "checked_at": "2026-12-01T09:24:35+00:00"
     },
     "LHR": {
-      "lowest": 1515,
+      "lowest": 1514,
       "price_level": "typical",
       "typical_range": [
         1400,
@@ -376,7 +372,7 @@
       ],
       "options": [
         {
-          "price": 1515,
+          "price": 1514,
           "airline": "China Southern",
           "airline_code": "CZ",
           "airlines": [
@@ -420,51 +416,7 @@
           "arrives": "2027-05-04 19:20"
         },
         {
-          "price": 1721,
-          "airline": "Etihad",
-          "airline_code": "EY",
-          "airlines": [
-            "Etihad"
-          ],
-          "flight_numbers": [
-            "EY 451",
-            "EY 61"
-          ],
-          "segments": [
-            {
-              "airline": "Etihad",
-              "code": "EY",
-              "flight_number": "EY 451",
-              "from": "SYD",
-              "to": "AUH",
-              "minutes": 865,
-              "operated_by": null
-            },
-            {
-              "airline": "Etihad",
-              "code": "EY",
-              "flight_number": "EY 61",
-              "from": "AUH",
-              "to": "LHR",
-              "minutes": 460,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "AUH",
-              "name": "Zayed International Airport",
-              "minutes": 135,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1460,
-          "departs": "2027-05-03 15:40",
-          "arrives": "2027-05-04 07:00"
-        },
-        {
-          "price": 1721,
+          "price": 1768,
           "airline": "Etihad",
           "airline_code": "EY",
           "airlines": [
@@ -508,7 +460,7 @@
           "arrives": "2027-05-04 12:45"
         },
         {
-          "price": 1779,
+          "price": 1778,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -553,7 +505,7 @@
           "arrives": "2027-05-04 06:25"
         },
         {
-          "price": 1779,
+          "price": 1778,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -598,7 +550,7 @@
           "arrives": "2027-05-04 06:25"
         },
         {
-          "price": 1780,
+          "price": 1779,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -643,7 +595,7 @@
           "arrives": "2027-05-04 13:15"
         },
         {
-          "price": 1785,
+          "price": 1784,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -688,7 +640,7 @@
           "arrives": "2027-05-04 06:35"
         },
         {
-          "price": 1789,
+          "price": 1788,
           "airline": "Qatar Airways",
           "airline_code": "QR",
           "airlines": [
@@ -730,12 +682,56 @@
           "total_minutes": 1565,
           "departs": "2027-05-03 20:10",
           "arrives": "2027-05-04 13:15"
+        },
+        {
+          "price": 1788,
+          "airline": "Etihad",
+          "airline_code": "EY",
+          "airlines": [
+            "Etihad"
+          ],
+          "flight_numbers": [
+            "EY 451",
+            "EY 61"
+          ],
+          "segments": [
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 451",
+              "from": "SYD",
+              "to": "AUH",
+              "minutes": 865,
+              "operated_by": null
+            },
+            {
+              "airline": "Etihad",
+              "code": "EY",
+              "flight_number": "EY 61",
+              "from": "AUH",
+              "to": "LHR",
+              "minutes": 460,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "AUH",
+              "name": "Zayed International Airport",
+              "minutes": 135,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1460,
+          "departs": "2027-05-03 15:40",
+          "arrives": "2027-05-04 07:00"
         }
       ],
-      "checked_at": "2026-11-30T01:55:57+00:00"
+      "checked_at": "2026-12-01T09:24:36+00:00"
     },
     "CDG": {
-      "lowest": 1675,
+      "lowest": 1674,
       "price_level": "low",
       "typical_range": [
         1850,
@@ -743,7 +739,7 @@
       ],
       "options": [
         {
-          "price": 1675,
+          "price": 1674,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -788,7 +784,7 @@
           "arrives": "2027-06-10 07:30"
         },
         {
-          "price": 1675,
+          "price": 1674,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -877,7 +873,7 @@
           "arrives": "2027-06-10 14:25"
         },
         {
-          "price": 1716,
+          "price": 1715,
           "airline": "Turkish Airlines",
           "airline_code": "TK",
           "airlines": [
@@ -938,7 +934,7 @@
           "arrives": "2027-06-10 15:05"
         },
         {
-          "price": 1927,
+          "price": 1925,
           "airline": "Etihad",
           "airline_code": "EY",
           "airlines": [
@@ -1026,7 +1022,7 @@
           "arrives": "2027-06-10 07:20"
         },
         {
-          "price": 2057,
+          "price": 2056,
           "airline": "Qantas",
           "airline_code": "QF",
           "airlines": [
@@ -1115,10 +1111,10 @@
           "arrives": "2027-06-10 05:55"
         }
       ],
-      "checked_at": "2026-11-30T01:55:59+00:00"
+      "checked_at": "2026-12-01T09:24:39+00:00"
     },
     "LAX": {
-      "lowest": 1076,
+      "lowest": 1125,
       "price_level": "low",
       "typical_range": [
         1150,
@@ -1126,7 +1122,7 @@
       ],
       "options": [
         {
-          "price": 1076,
+          "price": 1125,
           "airline": "Fiji Airways",
           "airline_code": "FJ",
           "airlines": [
@@ -1292,7 +1288,7 @@
           "arrives": "2027-04-14 06:00"
         }
       ],
-      "checked_at": "2026-11-30T01:56:01+00:00"
+      "checked_at": "2026-12-01T09:24:40+00:00"
     },
     "FCO": {
       "lowest": 1432,
@@ -1348,7 +1344,7 @@
           "arrives": "2027-09-03 20:55"
         },
         {
-          "price": 1477,
+          "price": 1476,
           "airline": "Turkish Airlines",
           "airline_code": "TK",
           "airlines": [
@@ -1499,7 +1495,7 @@
           "arrives": "2027-09-03 07:25"
         },
         {
-          "price": 2056,
+          "price": 2055,
           "airline": "Qatar Airways",
           "airline_code": "QR",
           "airlines": [
@@ -1543,7 +1539,7 @@
           "arrives": "2027-09-03 14:15"
         },
         {
-          "price": 2187,
+          "price": 2186,
           "airline": "Etihad",
           "airline_code": "EY",
           "airlines": [
@@ -1587,7 +1583,7 @@
           "arrives": "2027-09-03 18:20"
         },
         {
-          "price": 2227,
+          "price": 2226,
           "airline": "Etihad",
           "airline_code": "EY",
           "airlines": [
@@ -1631,7 +1627,7 @@
           "arrives": "2027-09-03 06:25"
         },
         {
-          "price": 2287,
+          "price": 2286,
           "airline": "Qantas",
           "airline_code": "QF",
           "airlines": [
@@ -1693,13 +1689,13 @@
           "arrives": "2027-09-03 22:30"
         }
       ],
-      "checked_at": "2026-11-30T01:56:08+00:00"
+      "checked_at": "2026-12-01T09:24:42+00:00"
     },
     "JFK": {
       "error": "Google Flights hasn't returned any results for this query.",
-      "failed_at": "2026-11-30T01:56:15+00:00"
+      "failed_at": "2026-12-01T09:24:47+00:00"
     }
   },
   "source": "live",
-  "updated_at": "2026-11-30T01:56:15+00:00"
+  "updated_at": "2026-12-01T09:24:47+00:00"
 }
