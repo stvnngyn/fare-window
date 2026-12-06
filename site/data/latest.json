@@ -1,7 +1,7 @@
 {
   "routes": {
     "HND": {
-      "lowest": 984,
+      "lowest": 985,
       "price_level": "typical",
       "typical_range": [
         820,
@@ -9,7 +9,7 @@
       ],
       "options": [
         {
-          "price": 984,
+          "price": 985,
           "airline": "Scoot",
           "airline_code": "TR",
           "airlines": [
@@ -50,50 +50,6 @@
           ],
           "total_minutes": 2255,
           "departs": "2027-02-12 13:25",
-          "arrives": "2027-02-14 01:00"
-        },
-        {
-          "price": 1153,
-          "airline": "Scoot",
-          "airline_code": "TR",
-          "airlines": [
-            "Scoot"
-          ],
-          "flight_numbers": [
-            "TR 43",
-            "TR 804"
-          ],
-          "segments": [
-            {
-              "airline": "Scoot",
-              "code": "TR",
-              "flight_number": "TR 43",
-              "from": "SYD",
-              "to": "SIN",
-              "minutes": 495,
-              "operated_by": null
-            },
-            {
-              "airline": "Scoot",
-              "code": "TR",
-              "flight_number": "TR 804",
-              "from": "SIN",
-              "to": "HND",
-              "minutes": 385,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "SIN",
-              "name": "Singapore Changi Airport",
-              "minutes": 975,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1855,
-          "departs": "2027-02-12 20:05",
           "arrives": "2027-02-14 01:00"
         },
         {
@@ -229,7 +185,7 @@
           "arrives": "2027-02-12 21:15"
         },
         {
-          "price": 1828,
+          "price": 1829,
           "airline": "Singapore Airlines",
           "airline_code": "SQ",
           "airlines": [
@@ -273,7 +229,7 @@
           "arrives": "2027-02-13 06:20"
         },
         {
-          "price": 1840,
+          "price": 1839,
           "airline": "Singapore Airlines",
           "airline_code": "SQ",
           "airlines": [
@@ -341,9 +297,35 @@
           "total_minutes": 590,
           "departs": "2027-02-12 12:25",
           "arrives": "2027-02-12 20:15"
+        },
+        {
+          "price": 2237,
+          "airline": "JAL",
+          "airline_code": "JL",
+          "airlines": [
+            "JAL"
+          ],
+          "flight_numbers": [
+            "JL 52"
+          ],
+          "segments": [
+            {
+              "airline": "JAL",
+              "code": "JL",
+              "flight_number": "JL 52",
+              "from": "SYD",
+              "to": "HND",
+              "minutes": 585,
+              "operated_by": null
+            }
+          ],
+          "layovers": [],
+          "total_minutes": 585,
+          "departs": "2027-02-12 09:25",
+          "arrives": "2027-02-12 17:10"
         }
       ],
-      "checked_at": "2026-12-05T02:27:32+00:00"
+      "checked_at": "2026-12-06T01:42:06+00:00"
     },
     "LHR": {
       "lowest": 1512,
@@ -710,7 +692,7 @@
           "arrives": "2027-05-04 13:15"
         }
       ],
-      "checked_at": "2026-12-05T02:27:33+00:00"
+      "checked_at": "2026-12-06T01:42:08+00:00"
     },
     "CDG": {
       "lowest": 1715,
@@ -782,7 +764,7 @@
           "arrives": "2027-06-10 15:05"
         },
         {
-          "price": 1747,
+          "price": 1745,
           "airline": "Malaysia Airlines",
           "airline_code": "MH",
           "airlines": [
@@ -960,7 +942,7 @@
           "arrives": "2027-06-10 14:25"
         },
         {
-          "price": 2030,
+          "price": 2029,
           "airline": "China Southern",
           "airline_code": "CZ",
           "airlines": [
@@ -1048,52 +1030,51 @@
           "arrives": "2027-06-10 06:45"
         },
         {
-          "price": 2076,
-          "airline": "Qantas",
-          "airline_code": "QF",
+          "price": 2102,
+          "airline": "Emirates",
+          "airline_code": "EK",
           "airlines": [
-            "Air France",
-            "Qantas"
+            "Emirates"
           ],
           "flight_numbers": [
-            "QF 1",
-            "AF 257"
+            "EK 417",
+            "EK 73"
           ],
           "segments": [
             {
-              "airline": "Qantas",
-              "code": "QF",
-              "flight_number": "QF 1",
+              "airline": "Emirates",
+              "code": "EK",
+              "flight_number": "EK 417",
               "from": "SYD",
-              "to": "SIN",
-              "minutes": 500,
+              "to": "DXB",
+              "minutes": 860,
               "operated_by": null
             },
             {
-              "airline": "Air France",
-              "code": "AF",
-              "flight_number": "AF 257",
-              "from": "SIN",
+              "airline": "Emirates",
+              "code": "EK",
+              "flight_number": "EK 73",
+              "from": "DXB",
               "to": "CDG",
-              "minutes": 815,
+              "minutes": 435,
               "operated_by": null
             }
           ],
           "layovers": [
             {
-              "id": "SIN",
-              "name": "Singapore Changi Airport",
-              "minutes": 65,
+              "id": "DXB",
+              "name": "Dubai International Airport",
+              "minutes": 230,
               "overnight": false,
               "airport_change": null
             }
           ],
-          "total_minutes": 1380,
-          "departs": "2027-06-09 14:55",
-          "arrives": "2027-06-10 05:55"
+          "total_minutes": 1525,
+          "departs": "2027-06-09 20:10",
+          "arrives": "2027-06-10 13:35"
         }
       ],
-      "checked_at": "2026-12-05T02:27:37+00:00"
+      "checked_at": "2026-12-06T01:42:16+00:00"
     },
     "LAX": {
       "lowest": 1167,
@@ -1174,7 +1155,7 @@
           "arrives": "2027-04-14 06:00"
         },
         {
-          "price": 1261,
+          "price": 1262,
           "airline": "United",
           "airline_code": "UA",
           "airlines": [
@@ -1315,7 +1296,7 @@
           "arrives": "2027-04-14 21:07"
         },
         {
-          "price": 2260,
+          "price": 2261,
           "airline": "Qantas",
           "airline_code": "QF",
           "airlines": [
@@ -1403,7 +1384,7 @@
           "arrives": "2027-04-14 09:00"
         }
       ],
-      "checked_at": "2026-12-05T02:27:38+00:00"
+      "checked_at": "2026-12-06T01:42:24+00:00"
     },
     "FCO": {
       "lowest": 1477,
@@ -1610,7 +1591,7 @@
           "arrives": "2027-09-03 07:25"
         },
         {
-          "price": 2099,
+          "price": 2098,
           "airline": "Qatar Airways",
           "airline_code": "QR",
           "airlines": [
@@ -1698,7 +1679,7 @@
           "arrives": "2027-09-03 18:20"
         },
         {
-          "price": 2226,
+          "price": 2206,
           "airline": "Etihad",
           "airline_code": "EY",
           "airlines": [
@@ -1742,75 +1723,74 @@
           "arrives": "2027-09-03 06:25"
         },
         {
-          "price": 2282,
-          "airline": "Qantas",
-          "airline_code": "QF",
+          "price": 2220,
+          "airline": "British Airways",
+          "airline_code": "BA",
           "airlines": [
-            "Condor",
-            "Qantas"
+            "British Airways"
           ],
           "flight_numbers": [
-            "QF 11",
-            "DE 2081",
-            "DE 4200"
+            "BA 16",
+            "BA 16",
+            "BA 546"
           ],
           "segments": [
             {
-              "airline": "Qantas",
-              "code": "QF",
-              "flight_number": "QF 11",
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 16",
               "from": "SYD",
-              "to": "LAX",
-              "minutes": 820,
+              "to": "SIN",
+              "minutes": 505,
               "operated_by": null
             },
             {
-              "airline": "Condor",
-              "code": "DE",
-              "flight_number": "DE 2081",
-              "from": "LAX",
-              "to": "FRA",
-              "minutes": 670,
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 16",
+              "from": "SIN",
+              "to": "LHR",
+              "minutes": 835,
               "operated_by": null
             },
             {
-              "airline": "Condor",
-              "code": "DE",
-              "flight_number": "DE 4200",
-              "from": "FRA",
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 546",
+              "from": "LHR",
               "to": "FCO",
-              "minutes": 110,
+              "minutes": 150,
               "operated_by": null
             }
           ],
           "layovers": [
             {
-              "id": "LAX",
-              "name": "Los Angeles International Airport",
-              "minutes": 585,
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 100,
               "overnight": false,
               "airport_change": null
             },
             {
-              "id": "FRA",
-              "name": "Frankfurt Airport",
-              "minutes": 465,
+              "id": "LHR",
+              "name": "Heathrow Airport",
+              "minutes": 120,
               "overnight": false,
               "airport_change": null
             }
           ],
-          "total_minutes": 2650,
-          "departs": "2027-09-02 10:20",
-          "arrives": "2027-09-03 22:30"
+          "total_minutes": 1710,
+          "departs": "2027-09-02 14:35",
+          "arrives": "2027-09-03 11:05"
         }
       ],
-      "checked_at": "2026-12-05T02:27:39+00:00"
+      "checked_at": "2026-12-06T01:42:32+00:00"
     },
     "JFK": {
       "error": "Google Flights hasn't returned any results for this query.",
-      "failed_at": "2026-12-05T02:27:47+00:00"
+      "failed_at": "2026-12-06T01:42:40+00:00"
     }
   },
   "source": "live",
-  "updated_at": "2026-12-05T02:27:47+00:00"
+  "updated_at": "2026-12-06T01:42:40+00:00"
 }
