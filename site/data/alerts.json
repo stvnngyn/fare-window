@@ -18,5 +18,9 @@
   "FCO": {
     "below": true,
     "last_alert_price": 1432
+  },
+  "JFK": {
+    "below": false,
+    "last_alert_price": null
   }
 }
