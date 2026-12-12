@@ -1,7 +1,7 @@
 {
   "routes": {
     "HND": {
-      "lowest": 988,
+      "lowest": 986,
       "price_level": "typical",
       "typical_range": [
         820,
@@ -9,7 +9,7 @@
       ],
       "options": [
         {
-          "price": 988,
+          "price": 986,
           "airline": "Scoot",
           "airline_code": "TR",
           "airlines": [
@@ -141,7 +141,73 @@
           "arrives": "2027-02-12 22:50"
         },
         {
-          "price": 1662,
+          "price": 1597,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "EVA Air",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 989",
+            "BR 326",
+            "BR 190"
+          ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 989",
+              "from": "SYD",
+              "to": "BNE",
+              "minutes": 90,
+              "operated_by": "Virgin Aust Intl for Virgin Aust"
+            },
+            {
+              "airline": "EVA Air",
+              "code": "BR",
+              "flight_number": "BR 326",
+              "from": "BNE",
+              "to": "TPE",
+              "minutes": 510,
+              "operated_by": null
+            },
+            {
+              "airline": "EVA Air",
+              "code": "BR",
+              "flight_number": "BR 190",
+              "from": "TSA",
+              "to": "HND",
+              "minutes": 170,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "BNE",
+              "name": "Brisbane Airport",
+              "minutes": 1565,
+              "overnight": true,
+              "airport_change": null
+            },
+            {
+              "id": "TPE",
+              "name": "Taipei Songshan Airport",
+              "minutes": 685,
+              "overnight": false,
+              "airport_change": {
+                "from": "TPE",
+                "to": "TSA",
+                "to_name": "Taipei Songshan Airport"
+              }
+            }
+          ],
+          "total_minutes": 3020,
+          "departs": "2027-02-12 20:00",
+          "arrives": "2027-02-14 20:20"
+        },
+        {
+          "price": 1663,
           "airline": "Philippine Airlines",
           "airline_code": "PR",
           "airlines": [
@@ -185,7 +251,7 @@
           "arrives": "2027-02-13 00:15"
         },
         {
-          "price": 1734,
+          "price": 1735,
           "airline": "THAI",
           "airline_code": "TG",
           "airlines": [
@@ -229,51 +295,7 @@
           "arrives": "2027-02-13 06:55"
         },
         {
-          "price": 1810,
-          "airline": "Singapore Airlines",
-          "airline_code": "SQ",
-          "airlines": [
-            "Singapore Airlines"
-          ],
-          "flight_numbers": [
-            "SQ 212",
-            "SQ 634"
-          ],
-          "segments": [
-            {
-              "airline": "Singapore Airlines",
-              "code": "SQ",
-              "flight_number": "SQ 212",
-              "from": "SYD",
-              "to": "SIN",
-              "minutes": 480,
-              "operated_by": null
-            },
-            {
-              "airline": "Singapore Airlines",
-              "code": "SQ",
-              "flight_number": "SQ 634",
-              "from": "SIN",
-              "to": "HND",
-              "minutes": 395,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "SIN",
-              "name": "Singapore Changi Airport",
-              "minutes": 60,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 935,
-          "departs": "2027-02-12 08:05",
-          "arrives": "2027-02-12 21:40"
-        },
-        {
-          "price": 1825,
+          "price": 1829,
           "airline": "Cathay Pacific",
           "airline_code": "CX",
           "airlines": [
@@ -317,33 +339,33 @@
           "arrives": "2027-02-12 21:15"
         },
         {
-          "price": 1914,
+          "price": 1871,
           "airline": "Singapore Airlines",
           "airline_code": "SQ",
           "airlines": [
             "Singapore Airlines"
           ],
           "flight_numbers": [
-            "SQ 222",
-            "SQ 636"
+            "SQ 212",
+            "SQ 634"
           ],
           "segments": [
             {
               "airline": "Singapore Airlines",
               "code": "SQ",
-              "flight_number": "SQ 222",
+              "flight_number": "SQ 212",
               "from": "SYD",
               "to": "SIN",
-              "minutes": 490,
+              "minutes": 480,
               "operated_by": null
             },
             {
               "airline": "Singapore Airlines",
               "code": "SQ",
-              "flight_number": "SQ 636",
+              "flight_number": "SQ 634",
               "from": "SIN",
               "to": "HND",
-              "minutes": 385,
+              "minutes": 395,
               "operated_by": null
             }
           ],
@@ -351,17 +373,17 @@
             {
               "id": "SIN",
               "name": "Singapore Changi Airport",
-              "minutes": 115,
+              "minutes": 60,
               "overnight": false,
               "airport_change": null
             }
           ],
-          "total_minutes": 990,
-          "departs": "2027-02-12 15:50",
-          "arrives": "2027-02-13 06:20"
+          "total_minutes": 935,
+          "departs": "2027-02-12 08:05",
+          "arrives": "2027-02-12 21:40"
         }
       ],
-      "checked_at": "2026-12-11T10:16:20+00:00"
+      "checked_at": "2026-12-12T10:32:54+00:00"
     },
     "LHR": {
       "lowest": 1676,
@@ -416,7 +438,7 @@
           "arrives": "2027-05-04 19:20"
         },
         {
-          "price": 1738,
+          "price": 1739,
           "airline": "Etihad",
           "airline_code": "EY",
           "airlines": [
@@ -460,7 +482,7 @@
           "arrives": "2027-05-04 12:45"
         },
         {
-          "price": 1758,
+          "price": 1759,
           "airline": "Etihad",
           "airline_code": "EY",
           "airlines": [
@@ -504,7 +526,7 @@
           "arrives": "2027-05-04 07:00"
         },
         {
-          "price": 1807,
+          "price": 1809,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -549,7 +571,7 @@
           "arrives": "2027-05-04 06:25"
         },
         {
-          "price": 1807,
+          "price": 1809,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -594,7 +616,7 @@
           "arrives": "2027-05-04 06:25"
         },
         {
-          "price": 1807,
+          "price": 1809,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -639,7 +661,7 @@
           "arrives": "2027-05-04 13:15"
         },
         {
-          "price": 1826,
+          "price": 1828,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -684,7 +706,7 @@
           "arrives": "2027-05-04 06:35"
         },
         {
-          "price": 1861,
+          "price": 1862,
           "airline": "Qatar Airways",
           "airline_code": "QR",
           "airlines": [
@@ -728,18 +750,59 @@
           "arrives": "2027-05-04 13:15"
         }
       ],
-      "checked_at": "2026-12-11T10:16:21+00:00"
+      "checked_at": "2026-12-12T10:32:57+00:00"
     },
     "CDG": {
-      "lowest": 1719,
-      "price_level": "low",
-      "typical_range": [
-        1850,
-        2750
-      ],
+      "lowest": 1333,
+      "price_level": null,
+      "typical_range": null,
       "options": [
         {
-          "price": 1719,
+          "price": 1333,
+          "airline": "Air China",
+          "airline_code": "CA",
+          "airlines": [
+            "Air China"
+          ],
+          "flight_numbers": [
+            "CA 174",
+            "CA 933"
+          ],
+          "segments": [
+            {
+              "airline": "Air China",
+              "code": "CA",
+              "flight_number": "CA 174",
+              "from": "SYD",
+              "to": "PEK",
+              "minutes": 705,
+              "operated_by": null
+            },
+            {
+              "airline": "Air China",
+              "code": "CA",
+              "flight_number": "CA 933",
+              "from": "PEK",
+              "to": "CDG",
+              "minutes": 650,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "PEK",
+              "name": "Beijing Capital International Airport",
+              "minutes": 1070,
+              "overnight": true,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 2425,
+          "departs": "2027-06-09 09:55",
+          "arrives": "2027-06-10 18:20"
+        },
+        {
+          "price": 1721,
           "airline": "Turkish Airlines",
           "airline_code": "TK",
           "airlines": [
@@ -800,7 +863,7 @@
           "arrives": "2027-06-10 15:05"
         },
         {
-          "price": 1746,
+          "price": 1750,
           "airline": "Malaysia Airlines",
           "airline_code": "MH",
           "airlines": [
@@ -844,7 +907,7 @@
           "arrives": "2027-06-11 06:55"
         },
         {
-          "price": 1867,
+          "price": 1868,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -889,7 +952,7 @@
           "arrives": "2027-06-10 07:30"
         },
         {
-          "price": 1867,
+          "price": 1868,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -934,7 +997,7 @@
           "arrives": "2027-06-10 14:25"
         },
         {
-          "price": 1877,
+          "price": 1878,
           "airline": "Qatar Airways",
           "airline_code": "QR",
           "airlines": [
@@ -978,50 +1041,6 @@
           "arrives": "2027-06-10 14:25"
         },
         {
-          "price": 2031,
-          "airline": "China Southern",
-          "airline_code": "CZ",
-          "airlines": [
-            "China Southern"
-          ],
-          "flight_numbers": [
-            "CZ 8092",
-            "CZ 347"
-          ],
-          "segments": [
-            {
-              "airline": "China Southern",
-              "code": "CZ",
-              "flight_number": "CZ 8092",
-              "from": "SYD",
-              "to": "CAN",
-              "minutes": 590,
-              "operated_by": null
-            },
-            {
-              "airline": "China Southern",
-              "code": "CZ",
-              "flight_number": "CZ 347",
-              "from": "CAN",
-              "to": "CDG",
-              "minutes": 750,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "CAN",
-              "name": "Guangzhou Baiyun International Airport",
-              "minutes": 170,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1510,
-          "departs": "2027-06-09 14:10",
-          "arrives": "2027-06-10 07:20"
-        },
-        {
           "price": 2057,
           "airline": "Qantas",
           "airline_code": "QF",
@@ -1048,7 +1067,7 @@
               "flight_number": "QF 33",
               "from": "PER",
               "to": "CDG",
-              "minutes": 1025,
+              "minutes": 1020,
               "operated_by": null
             }
           ],
@@ -1056,7 +1075,7 @@
             {
               "id": "PER",
               "name": "Perth Airport",
-              "minutes": 165,
+              "minutes": 170,
               "overnight": false,
               "airport_change": null
             }
@@ -1066,7 +1085,7 @@
           "arrives": "2027-06-10 06:40"
         },
         {
-          "price": 2104,
+          "price": 2105,
           "airline": "Emirates",
           "airline_code": "EK",
           "airlines": [
@@ -1110,7 +1129,7 @@
           "arrives": "2027-06-10 13:35"
         }
       ],
-      "checked_at": "2026-12-11T10:16:22+00:00"
+      "checked_at": "2026-12-12T10:33:08+00:00"
     },
     "LAX": {
       "lowest": 1175,
@@ -1192,6 +1211,50 @@
         },
         {
           "price": 1262,
+          "airline": "United",
+          "airline_code": "UA",
+          "airlines": [
+            "United"
+          ],
+          "flight_numbers": [
+            "UA 870",
+            "UA 2487"
+          ],
+          "segments": [
+            {
+              "airline": "United",
+              "code": "UA",
+              "flight_number": "UA 870",
+              "from": "SYD",
+              "to": "SFO",
+              "minutes": 815,
+              "operated_by": null
+            },
+            {
+              "airline": "United",
+              "code": "UA",
+              "flight_number": "UA 2487",
+              "from": "SFO",
+              "to": "LAX",
+              "minutes": 97,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "SFO",
+              "name": "San Francisco International Airport",
+              "minutes": 218,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1130,
+          "departs": "2027-04-14 10:10",
+          "arrives": "2027-04-14 12:00"
+        },
+        {
+          "price": 1263,
           "airline": "United",
           "airline_code": "UA",
           "airlines": [
@@ -1285,12 +1348,101 @@
           "total_minutes": 830,
           "departs": "2027-04-14 09:10",
           "arrives": "2027-04-14 06:00"
+        },
+        {
+          "price": 2237,
+          "airline": "Qantas",
+          "airline_code": "QF",
+          "airlines": [
+            "American",
+            "Qantas"
+          ],
+          "flight_numbers": [
+            "QF 73",
+            "AA 6217"
+          ],
+          "segments": [
+            {
+              "airline": "Qantas",
+              "code": "QF",
+              "flight_number": "QF 73",
+              "from": "SYD",
+              "to": "SFO",
+              "minutes": 800,
+              "operated_by": null
+            },
+            {
+              "airline": "American",
+              "code": "AA",
+              "flight_number": "AA 6217",
+              "from": "SFO",
+              "to": "LAX",
+              "minutes": 96,
+              "operated_by": "SkyWest Airlines as American Eagle"
+            }
+          ],
+          "layovers": [
+            {
+              "id": "SFO",
+              "name": "San Francisco International Airport",
+              "minutes": 106,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1002,
+          "departs": "2027-04-14 21:25",
+          "arrives": "2027-04-14 21:07"
+        },
+        {
+          "price": 2271,
+          "airline": "Qantas",
+          "airline_code": "QF",
+          "airlines": [
+            "Qantas"
+          ],
+          "flight_numbers": [
+            "QF 510",
+            "QF 15"
+          ],
+          "segments": [
+            {
+              "airline": "Qantas",
+              "code": "QF",
+              "flight_number": "QF 510",
+              "from": "SYD",
+              "to": "BNE",
+              "minutes": 95,
+              "operated_by": null
+            },
+            {
+              "airline": "Qantas",
+              "code": "QF",
+              "flight_number": "QF 15",
+              "from": "BNE",
+              "to": "LAX",
+              "minutes": 775,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "BNE",
+              "name": "Brisbane Airport",
+              "minutes": 100,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 970,
+          "departs": "2027-04-14 09:50",
+          "arrives": "2027-04-14 09:00"
         }
       ],
-      "checked_at": "2026-12-11T10:16:23+00:00"
+      "checked_at": "2026-12-12T10:33:09+00:00"
     },
     "FCO": {
-      "lowest": 1480,
+      "lowest": 1482,
       "price_level": "low",
       "typical_range": [
         1900,
@@ -1298,7 +1450,7 @@
       ],
       "options": [
         {
-          "price": 1480,
+          "price": 1482,
           "airline": "Turkish Airlines",
           "airline_code": "TK",
           "airlines": [
@@ -1359,7 +1511,7 @@
           "arrives": "2027-09-03 14:00"
         },
         {
-          "price": 1520,
+          "price": 1521,
           "airline": "Virgin Australia",
           "airline_code": "VA",
           "airlines": [
@@ -1494,67 +1646,6 @@
           "arrives": "2027-09-03 07:25"
         },
         {
-          "price": 2095,
-          "airline": "British Airways",
-          "airline_code": "BA",
-          "airlines": [
-            "British Airways"
-          ],
-          "flight_numbers": [
-            "BA 16",
-            "BA 16",
-            "BA 546"
-          ],
-          "segments": [
-            {
-              "airline": "British Airways",
-              "code": "BA",
-              "flight_number": "BA 16",
-              "from": "SYD",
-              "to": "SIN",
-              "minutes": 505,
-              "operated_by": null
-            },
-            {
-              "airline": "British Airways",
-              "code": "BA",
-              "flight_number": "BA 16",
-              "from": "SIN",
-              "to": "LHR",
-              "minutes": 835,
-              "operated_by": null
-            },
-            {
-              "airline": "British Airways",
-              "code": "BA",
-              "flight_number": "BA 546",
-              "from": "LHR",
-              "to": "FCO",
-              "minutes": 150,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "SIN",
-              "name": "Singapore Changi Airport",
-              "minutes": 100,
-              "overnight": false,
-              "airport_change": null
-            },
-            {
-              "id": "LHR",
-              "name": "Heathrow Airport",
-              "minutes": 120,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1710,
-          "departs": "2027-09-02 14:35",
-          "arrives": "2027-09-03 11:05"
-        },
-        {
           "price": 2098,
           "airline": "Qatar Airways",
           "airline_code": "QR",
@@ -1685,12 +1776,73 @@
           "total_minutes": 1365,
           "departs": "2027-09-02 15:40",
           "arrives": "2027-09-03 06:25"
+        },
+        {
+          "price": 2222,
+          "airline": "British Airways",
+          "airline_code": "BA",
+          "airlines": [
+            "British Airways"
+          ],
+          "flight_numbers": [
+            "BA 16",
+            "BA 16",
+            "BA 546"
+          ],
+          "segments": [
+            {
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 16",
+              "from": "SYD",
+              "to": "SIN",
+              "minutes": 505,
+              "operated_by": null
+            },
+            {
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 16",
+              "from": "SIN",
+              "to": "LHR",
+              "minutes": 835,
+              "operated_by": null
+            },
+            {
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 546",
+              "from": "LHR",
+              "to": "FCO",
+              "minutes": 150,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "SIN",
+              "name": "Singapore Changi Airport",
+              "minutes": 100,
+              "overnight": false,
+              "airport_change": null
+            },
+            {
+              "id": "LHR",
+              "name": "Heathrow Airport",
+              "minutes": 120,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1710,
+          "departs": "2027-09-02 14:35",
+          "arrives": "2027-09-03 11:05"
         }
       ],
-      "checked_at": "2026-12-11T10:16:29+00:00"
+      "checked_at": "2026-12-12T10:33:11+00:00"
     },
     "JFK": {
-      "lowest": 2057,
+      "lowest": 2058,
       "price_level": "high",
       "typical_range": [
         1500,
@@ -1698,7 +1850,7 @@
       ],
       "options": [
         {
-          "price": 2057,
+          "price": 2058,
           "airline": "Qantas",
           "airline_code": "QF",
           "airlines": [
@@ -1743,7 +1895,7 @@
           "arrives": "2027-10-18 21:00"
         },
         {
-          "price": 2158,
+          "price": 2164,
           "airline": "Cathay Pacific",
           "airline_code": "CX",
           "airlines": [
@@ -1787,7 +1939,7 @@
           "arrives": "2027-10-18 20:35"
         },
         {
-          "price": 2158,
+          "price": 2164,
           "airline": "Cathay Pacific",
           "airline_code": "CX",
           "airlines": [
@@ -1875,7 +2027,7 @@
           "arrives": "2027-10-19 13:10"
         },
         {
-          "price": 2299,
+          "price": 2300,
           "airline": "China Airlines",
           "airline_code": "CI",
           "airlines": [
@@ -1919,7 +2071,7 @@
           "arrives": "2027-10-19 20:40"
         },
         {
-          "price": 2314,
+          "price": 2315,
           "airline": "Delta",
           "airline_code": "DL",
           "airlines": [
@@ -1963,7 +2115,7 @@
           "arrives": "2027-10-18 15:25"
         },
         {
-          "price": 2315,
+          "price": 2316,
           "airline": "American",
           "airline_code": "AA",
           "airlines": [
@@ -2052,9 +2204,9 @@
           "arrives": "2027-10-18 16:29"
         }
       ],
-      "checked_at": "2026-12-11T10:16:30+00:00"
+      "checked_at": "2026-12-12T10:33:17+00:00"
     }
   },
   "source": "live",
-  "updated_at": "2026-12-11T10:16:30+00:00"
+  "updated_at": "2026-12-12T10:33:17+00:00"
 }
