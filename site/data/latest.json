@@ -97,51 +97,113 @@
           "arrives": "2027-02-12 22:50"
         },
         {
-          "price": 1678,
-          "airline": "China Southern",
-          "airline_code": "CZ",
+          "price": 1561,
+          "airline": "Malaysia Airlines",
+          "airline_code": "MH",
           "airlines": [
-            "China Southern"
+            "JAL",
+            "Malaysia Airlines"
           ],
           "flight_numbers": [
-            "CZ 602",
-            "CZ 385"
+            "MH 122",
+            "MH 56",
+            "JL 306"
           ],
           "segments": [
             {
-              "airline": "China Southern",
-              "code": "CZ",
-              "flight_number": "CZ 602",
+              "airline": "Malaysia Airlines",
+              "code": "MH",
+              "flight_number": "MH 122",
               "from": "SYD",
-              "to": "CAN",
-              "minutes": 575,
+              "to": "KUL",
+              "minutes": 535,
               "operated_by": null
             },
             {
-              "airline": "China Southern",
-              "code": "CZ",
-              "flight_number": "CZ 385",
-              "from": "CAN",
+              "airline": "Malaysia Airlines",
+              "code": "MH",
+              "flight_number": "MH 56",
+              "from": "KUL",
+              "to": "FUK",
+              "minutes": 380,
+              "operated_by": null
+            },
+            {
+              "airline": "JAL",
+              "code": "JL",
+              "flight_number": "JL 306",
+              "from": "FUK",
               "to": "HND",
-              "minutes": 225,
+              "minutes": 95,
               "operated_by": null
             }
           ],
           "layovers": [
             {
-              "id": "CAN",
-              "name": "Guangzhou Baiyun International Airport",
-              "minutes": 1085,
-              "overnight": true,
+              "id": "KUL",
+              "name": "Kuala Lumpur International Airport",
+              "minutes": 360,
+              "overnight": false,
+              "airport_change": null
+            },
+            {
+              "id": "FUK",
+              "name": "Fukuoka Airport",
+              "minutes": 135,
+              "overnight": false,
               "airport_change": null
             }
           ],
-          "total_minutes": 1885,
-          "departs": "2027-02-12 08:10",
-          "arrives": "2027-02-13 13:35"
+          "total_minutes": 1505,
+          "departs": "2027-02-12 11:50",
+          "arrives": "2027-02-13 10:55"
         },
         {
-          "price": 1685,
+          "price": 1736,
+          "airline": "THAI",
+          "airline_code": "TG",
+          "airlines": [
+            "THAI"
+          ],
+          "flight_numbers": [
+            "TG 472",
+            "TG 682"
+          ],
+          "segments": [
+            {
+              "airline": "THAI",
+              "code": "TG",
+              "flight_number": "TG 472",
+              "from": "SYD",
+              "to": "BKK",
+              "minutes": 565,
+              "operated_by": null
+            },
+            {
+              "airline": "THAI",
+              "code": "TG",
+              "flight_number": "TG 682",
+              "from": "BKK",
+              "to": "HND",
+              "minutes": 340,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "BKK",
+              "name": "Suvarnabhumi Airport",
+              "minutes": 145,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1050,
+          "departs": "2027-02-12 15:25",
+          "arrives": "2027-02-13 06:55"
+        },
+        {
+          "price": 1755,
           "airline": "Philippine Airlines",
           "airline_code": "PR",
           "airlines": [
@@ -185,7 +247,7 @@
           "arrives": "2027-02-13 00:15"
         },
         {
-          "price": 1918,
+          "price": 1917,
           "airline": "Singapore Airlines",
           "airline_code": "SQ",
           "airlines": [
@@ -255,7 +317,7 @@
           "arrives": "2027-02-12 20:15"
         },
         {
-          "price": 2289,
+          "price": 2461,
           "airline": "ANA",
           "airline_code": "NH",
           "airlines": [
@@ -279,35 +341,9 @@
           "total_minutes": 575,
           "departs": "2027-02-12 21:45",
           "arrives": "2027-02-13 05:20"
-        },
-        {
-          "price": 2539,
-          "airline": "JAL",
-          "airline_code": "JL",
-          "airlines": [
-            "JAL"
-          ],
-          "flight_numbers": [
-            "JL 52"
-          ],
-          "segments": [
-            {
-              "airline": "JAL",
-              "code": "JL",
-              "flight_number": "JL 52",
-              "from": "SYD",
-              "to": "HND",
-              "minutes": 585,
-              "operated_by": null
-            }
-          ],
-          "layovers": [],
-          "total_minutes": 585,
-          "departs": "2027-02-12 09:25",
-          "arrives": "2027-02-12 17:10"
         }
       ],
-      "checked_at": "2026-12-18T23:43:04+00:00"
+      "checked_at": "2026-12-19T23:02:36+00:00"
     },
     "LHR": {
       "lowest": 1522,
@@ -360,94 +396,6 @@
           "total_minutes": 2290,
           "departs": "2027-05-03 14:10",
           "arrives": "2027-05-04 19:20"
-        },
-        {
-          "price": 1653,
-          "airline": "Vietnam Airlines",
-          "airline_code": "VN",
-          "airlines": [
-            "Vietnam Airlines"
-          ],
-          "flight_numbers": [
-            "VN 772",
-            "VN 51"
-          ],
-          "segments": [
-            {
-              "airline": "Vietnam Airlines",
-              "code": "VN",
-              "flight_number": "VN 772",
-              "from": "SYD",
-              "to": "SGN",
-              "minutes": 540,
-              "operated_by": null
-            },
-            {
-              "airline": "Vietnam Airlines",
-              "code": "VN",
-              "flight_number": "VN 51",
-              "from": "SGN",
-              "to": "LHR",
-              "minutes": 805,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "SGN",
-              "name": "Tan Son Nhat International Airport",
-              "minutes": 1090,
-              "overnight": true,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 2435,
-          "departs": "2027-05-03 10:15",
-          "arrives": "2027-05-04 17:50"
-        },
-        {
-          "price": 1662,
-          "airline": "Air India",
-          "airline_code": "AI",
-          "airlines": [
-            "Air India"
-          ],
-          "flight_numbers": [
-            "AI 301",
-            "AI 111"
-          ],
-          "segments": [
-            {
-              "airline": "Air India",
-              "code": "AI",
-              "flight_number": "AI 301",
-              "from": "SYD",
-              "to": "DEL",
-              "minutes": 775,
-              "operated_by": null
-            },
-            {
-              "airline": "Air India",
-              "code": "AI",
-              "flight_number": "AI 111",
-              "from": "DEL",
-              "to": "LHR",
-              "minutes": 630,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "DEL",
-              "name": "Indira Gandhi International Airport",
-              "minutes": 65,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1470,
-          "departs": "2027-05-03 20:00",
-          "arrives": "2027-05-04 11:30"
         },
         {
           "price": 1682,
@@ -670,18 +618,149 @@
           "total_minutes": 1415,
           "departs": "2027-05-03 15:50",
           "arrives": "2027-05-04 06:25"
+        },
+        {
+          "price": 1785,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "Qatar Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 3",
+            "QR 3"
+          ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 3",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "Qatar Airways",
+              "code": "QR",
+              "flight_number": "QR 3",
+              "from": "DOH",
+              "to": "LHR",
+              "minutes": 435,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 135,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1460,
+          "departs": "2027-05-03 21:55",
+          "arrives": "2027-05-04 13:15"
+        },
+        {
+          "price": 1786,
+          "airline": "Virgin Australia",
+          "airline_code": "VA",
+          "airlines": [
+            "British Airways",
+            "Virgin Australia"
+          ],
+          "flight_numbers": [
+            "VA 3",
+            "BA 122"
+          ],
+          "segments": [
+            {
+              "airline": "Virgin Australia",
+              "code": "VA",
+              "flight_number": "VA 3",
+              "from": "SYD",
+              "to": "DOH",
+              "minutes": 890,
+              "operated_by": "Qatar Airways for Virgin Australia"
+            },
+            {
+              "airline": "British Airways",
+              "code": "BA",
+              "flight_number": "BA 122",
+              "from": "DOH",
+              "to": "LHR",
+              "minutes": 450,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "DOH",
+              "name": "Hamad International Airport",
+              "minutes": 130,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1470,
+          "departs": "2027-05-03 21:55",
+          "arrives": "2027-05-04 13:25"
         }
       ],
-      "checked_at": "2026-12-18T23:43:10+00:00"
+      "checked_at": "2026-12-19T23:02:39+00:00"
     },
     "CDG": {
-      "lowest": 1733,
-      "price_level": "low",
-      "typical_range": [
-        1850,
-        2750
-      ],
+      "lowest": 1362,
+      "price_level": null,
+      "typical_range": null,
       "options": [
+        {
+          "price": 1362,
+          "airline": "Air China",
+          "airline_code": "CA",
+          "airlines": [
+            "Air China"
+          ],
+          "flight_numbers": [
+            "CA 174",
+            "CA 933"
+          ],
+          "segments": [
+            {
+              "airline": "Air China",
+              "code": "CA",
+              "flight_number": "CA 174",
+              "from": "SYD",
+              "to": "PEK",
+              "minutes": 705,
+              "operated_by": null
+            },
+            {
+              "airline": "Air China",
+              "code": "CA",
+              "flight_number": "CA 933",
+              "from": "PEK",
+              "to": "CDG",
+              "minutes": 650,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "PEK",
+              "name": "Beijing Capital International Airport",
+              "minutes": 1070,
+              "overnight": true,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 2425,
+          "departs": "2027-06-09 09:55",
+          "arrives": "2027-06-10 18:20"
+        },
         {
           "price": 1733,
           "airline": "Turkish Airlines",
@@ -744,51 +823,7 @@
           "arrives": "2027-06-10 15:05"
         },
         {
-          "price": 1757,
-          "airline": "Air India",
-          "airline_code": "AI",
-          "airlines": [
-            "Air India"
-          ],
-          "flight_numbers": [
-            "AI 301",
-            "AI 143"
-          ],
-          "segments": [
-            {
-              "airline": "Air India",
-              "code": "AI",
-              "flight_number": "AI 301",
-              "from": "SYD",
-              "to": "DEL",
-              "minutes": 775,
-              "operated_by": null
-            },
-            {
-              "airline": "Air India",
-              "code": "AI",
-              "flight_number": "AI 143",
-              "from": "DEL",
-              "to": "CDG",
-              "minutes": 585,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "DEL",
-              "name": "Indira Gandhi International Airport",
-              "minutes": 515,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1875,
-          "departs": "2027-06-09 20:00",
-          "arrives": "2027-06-10 19:15"
-        },
-        {
-          "price": 1767,
+          "price": 1776,
           "airline": "Malaysia Airlines",
           "airline_code": "MH",
           "airlines": [
@@ -830,6 +865,50 @@
           "total_minutes": 2445,
           "departs": "2027-06-09 22:10",
           "arrives": "2027-06-11 06:55"
+        },
+        {
+          "price": 1785,
+          "airline": "China Eastern",
+          "airline_code": "MU",
+          "airlines": [
+            "China Eastern"
+          ],
+          "flight_numbers": [
+            "MU 562",
+            "MU 569"
+          ],
+          "segments": [
+            {
+              "airline": "China Eastern",
+              "code": "MU",
+              "flight_number": "MU 562",
+              "from": "SYD",
+              "to": "PVG",
+              "minutes": 615,
+              "operated_by": null
+            },
+            {
+              "airline": "China Eastern",
+              "code": "MU",
+              "flight_number": "MU 569",
+              "from": "PVG",
+              "to": "CDG",
+              "minutes": 740,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "PVG",
+              "name": "Shanghai Pudong International Airport",
+              "minutes": 1060,
+              "overnight": true,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 2415,
+          "departs": "2027-06-09 11:00",
+          "arrives": "2027-06-10 19:15"
         },
         {
           "price": 1852,
@@ -966,50 +1045,6 @@
           "arrives": "2027-06-10 14:25"
         },
         {
-          "price": 1944,
-          "airline": "Vietnam Airlines",
-          "airline_code": "VN",
-          "airlines": [
-            "Vietnam Airlines"
-          ],
-          "flight_numbers": [
-            "VN 786",
-            "VN 19"
-          ],
-          "segments": [
-            {
-              "airline": "Vietnam Airlines",
-              "code": "VN",
-              "flight_number": "VN 786",
-              "from": "SYD",
-              "to": "HAN",
-              "minutes": 605,
-              "operated_by": null
-            },
-            {
-              "airline": "Vietnam Airlines",
-              "code": "VN",
-              "flight_number": "VN 19",
-              "from": "HAN",
-              "to": "CDG",
-              "minutes": 760,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "HAN",
-              "name": "Noi Bai International Airport",
-              "minutes": 120,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1485,
-          "departs": "2027-06-09 14:15",
-          "arrives": "2027-06-10 07:00"
-        },
-        {
           "price": 2018,
           "airline": "Etihad",
           "airline_code": "EY",
@@ -1054,60 +1089,16 @@
           "arrives": "2027-06-10 07:55"
         }
       ],
-      "checked_at": "2026-12-18T23:43:18+00:00"
+      "checked_at": "2026-12-19T23:02:45+00:00"
     },
     "LAX": {
-      "lowest": 1168,
+      "lowest": 1257,
       "price_level": "typical",
       "typical_range": [
         1150,
         2200
       ],
       "options": [
-        {
-          "price": 1168,
-          "airline": "Fiji Airways",
-          "airline_code": "FJ",
-          "airlines": [
-            "Fiji Airways"
-          ],
-          "flight_numbers": [
-            "FJ 910",
-            "FJ 810"
-          ],
-          "segments": [
-            {
-              "airline": "Fiji Airways",
-              "code": "FJ",
-              "flight_number": "FJ 910",
-              "from": "SYD",
-              "to": "NAN",
-              "minutes": 240,
-              "operated_by": null
-            },
-            {
-              "airline": "Fiji Airways",
-              "code": "FJ",
-              "flight_number": "FJ 810",
-              "from": "NAN",
-              "to": "LAX",
-              "minutes": 625,
-              "operated_by": null
-            }
-          ],
-          "layovers": [
-            {
-              "id": "NAN",
-              "name": "Nadi International Airport",
-              "minutes": 145,
-              "overnight": false,
-              "airport_change": null
-            }
-          ],
-          "total_minutes": 1010,
-          "departs": "2027-04-14 13:15",
-          "arrives": "2027-04-14 13:05"
-        },
         {
           "price": 1257,
           "airline": "United",
@@ -1179,6 +1170,50 @@
           "arrives": "2027-04-14 10:30"
         },
         {
+          "price": 1535,
+          "airline": "Fiji Airways",
+          "airline_code": "FJ",
+          "airlines": [
+            "Fiji Airways"
+          ],
+          "flight_numbers": [
+            "FJ 910",
+            "FJ 810"
+          ],
+          "segments": [
+            {
+              "airline": "Fiji Airways",
+              "code": "FJ",
+              "flight_number": "FJ 910",
+              "from": "SYD",
+              "to": "NAN",
+              "minutes": 240,
+              "operated_by": null
+            },
+            {
+              "airline": "Fiji Airways",
+              "code": "FJ",
+              "flight_number": "FJ 810",
+              "from": "NAN",
+              "to": "LAX",
+              "minutes": 625,
+              "operated_by": null
+            }
+          ],
+          "layovers": [
+            {
+              "id": "NAN",
+              "name": "Nadi International Airport",
+              "minutes": 145,
+              "overnight": false,
+              "airport_change": null
+            }
+          ],
+          "total_minutes": 1010,
+          "departs": "2027-04-14 13:15",
+          "arrives": "2027-04-14 13:05"
+        },
+        {
           "price": 1736,
           "airline": "Delta",
           "airline_code": "DL",
@@ -1195,14 +1230,14 @@
               "flight_number": "DL 40",
               "from": "SYD",
               "to": "LAX",
-              "minutes": 830,
+              "minutes": 825,
               "operated_by": null
             }
           ],
           "layovers": [],
-          "total_minutes": 830,
+          "total_minutes": 825,
           "departs": "2027-04-14 09:15",
-          "arrives": "2027-04-14 06:05"
+          "arrives": "2027-04-14 06:00"
         },
         {
           "price": 2231,
@@ -1231,7 +1266,7 @@
           "arrives": "2027-04-14 06:00"
         }
       ],
-      "checked_at": "2026-12-18T23:43:19+00:00"
+      "checked_at": "2026-12-19T23:02:51+00:00"
     },
     "FCO": {
       "lowest": 1524,
@@ -1614,7 +1649,7 @@
           "arrives": "2027-09-03 06:25"
         }
       ],
-      "checked_at": "2026-12-18T23:43:22+00:00"
+      "checked_at": "2026-12-19T23:02:53+00:00"
     },
     "JFK": {
       "lowest": 2060,
@@ -1996,9 +2031,9 @@
           "arrives": "2027-10-18 16:29"
         }
       ],
-      "checked_at": "2026-12-18T23:43:29+00:00"
+      "checked_at": "2026-12-19T23:03:00+00:00"
     }
   },
   "source": "live",
-  "updated_at": "2026-12-18T23:43:29+00:00"
+  "updated_at": "2026-12-19T23:03:00+00:00"
 }

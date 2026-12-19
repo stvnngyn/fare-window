@@ -9,10 +9,10 @@
   },
   "CDG": {
     "below": true,
-    "last_alert_price": 1329
+    "last_alert_price": 1362
   },
   "LAX": {
-    "below": true,
+    "below": false,
     "last_alert_price": 1076
   },
   "FCO": {
