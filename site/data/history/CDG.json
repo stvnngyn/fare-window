@@ -453,5 +453,10 @@
     "date": "2026-12-29",
     "lowest": 1425,
     "source": "check"
+  },
+  {
+    "date": "2026-12-30",
+    "lowest": 1422,
+    "source": "check"
   }
 ]
