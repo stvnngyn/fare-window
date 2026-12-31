@@ -193,5 +193,10 @@
     "date": "2026-12-30",
     "lowest": 2018,
     "source": "check"
+  },
+  {
+    "date": "2026-12-31",
+    "lowest": 2018,
+    "source": "check"
   }
 ]
