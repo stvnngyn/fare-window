@@ -450,6 +450,11 @@
     "source": "check"
   },
   {
+    "date": "2026-12-28",
+    "lowest": 1724,
+    "source": "google"
+  },
+  {
     "date": "2026-12-29",
     "lowest": 1425,
     "source": "check"
@@ -462,6 +467,11 @@
   {
     "date": "2026-12-31",
     "lowest": 1427,
+    "source": "check"
+  },
+  {
+    "date": "2027-01-01",
+    "lowest": 1725,
     "source": "check"
   }
 ]
